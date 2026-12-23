@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PourShelf · Bottle Ratings & Prices</title>
+<meta name="description" content="Rate spirits on a 5-point half-step scale, scan or type a bottle, and check if the shelf price is a good deal.">
+<meta name="theme-color" content="#14100c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥃</text></svg>">
+<link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2314100c'/><text y='.9em' font-size='80'>🥃</text></svg>">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">🥃</div>
+    <div>
+      <h1>PourShelf</h1>
+      <p class="tag">Ratings, your scores &amp; shelf-price deal checks</p>
+    </div>
+    <a class="hub" href="https://thejonpais.github.io/" aria-label="Back to JP3's Apps">Apps</a>
+  </div>
+  <div class="actions">
+    <button class="btn primary" id="btnScan" type="button">📷 Scan Bottle</button>
+    <button class="btn" id="btnAdd" type="button">＋ Add Bottle</button>
+  </div>
+  <div class="searchrow">
+    <input id="search" type="search" placeholder="Search bottle, brand or tasting note…" autocomplete="off" enterkeyhint="search" aria-label="Search bottles">
+    <select id="sort" aria-label="Sort bottles">
+      <option value="community">Community rating</option>
+      <option value="mine">My rating</option>
+      <option value="priceAsc">Price: low → high</option>
+      <option value="priceDesc">Price: high → low</option>
+      <option value="az">A → Z</option>
+    </select>
+  </div>
+  <nav class="pills" id="pills" aria-label="Categories"></nav>
+</header>
+
+<main>
+  <div class="count" id="count"></div>
+  <section id="list" class="list" aria-live="polite"></section>
+  <div id="empty" class="empty" hidden></div>
+</main>
+
+<footer class="foot">
+  <div id="freshness">Loading catalog…</div>
+  <div class="footbtns">
+    <button class="btn small" id="btnExport" type="button">⬇ Export my ratings</button>
+    <button class="btn small" id="btnImport" type="button">⬆ Import</button>
+    <input type="file" id="importFile" accept="application/json,.json" hidden>
+  </div>
+  <p class="fine">Prices are typical US retail averages for the listed bottle size and refresh weekly. Ratings are community scores converted to a 5-point scale; sources are shown on each bottle. Your ratings stay on this device. Please enjoy responsibly, 21+.</p>
+</footer>
+
+<!-- Bottle detail -->
+<div class="sheet" id="detail" hidden role="dialog" aria-modal="true" aria-labelledby="dName">
+  <div class="sheetcard" id="detailCard"></div>
+</div>
+
+<!-- Add bottle -->
+<div class="sheet" id="addSheet" hidden role="dialog" aria-modal="true" aria-labelledby="addTitle">
+  <div class="sheetcard">
+    <div class="sheethead"><h2 id="addTitle">Add a bottle</h2><button class="x" data-close type="button" aria-label="Close">✕</button></div>
+    <form id="addForm" autocomplete="off">
+      <label>Bottle name<input id="aName" required maxlength="120" placeholder="e.g. Michter's 10 Year Bourbon"></label>
+      <div class="two">
+        <label>Brand <span class="opt">(optional)</span><input id="aBrand" maxlength="80"></label>
+        <label>Category<select id="aCat"></select></label>
+      </div>
+      <div class="two">
+        <label>Average price <span class="opt">(optional)</span><input id="aAvg" type="number" inputmode="decimal" min="0" step="0.01" placeholder="$"></label>
+        <label>Price I paid <span class="opt">(optional)</span><input id="aPaid" type="number" inputmode="decimal" min="0" step="0.01" placeholder="$"></label>
+      </div>
+      <div class="field"><div class="flabel">My rating <span class="opt">(optional)</span></div><div id="aRating" class="picker"></div></div>
+      <label>Tasting notes<textarea id="aNotes" rows="3" maxlength="1000" placeholder="What did you taste? Would you buy it again?"></textarea></label>
+      <div class="row end"><button class="btn" type="button" data-close>Cancel</button><button class="btn primary" type="submit">Save bottle</button></div>
+    </form>
+  </div>
+</div>
+
+<!-- Scan -->
+<div class="sheet" id="scanSheet" hidden role="dialog" aria-modal="true" aria-labelledby="scanTitle">
+  <div class="sheetcard">
+    <div class="sheethead"><h2 id="scanTitle">Scan a bottle</h2><button class="x" data-close type="button" aria-label="Close">✕</button></div>
+    <label class="capture" id="captureLabel">
+      <input type="file" id="scanFile" accept="image/*" capture="environment" hidden>
+      <span>📸 Take a photo of the label</span>
+    </label>
+    <button class="btn wide" id="btnLibrary" type="button">🖼 Choose from photos</button>
+    <input type="file" id="scanLib" accept="image/*" hidden>
+    <img id="scanPreview" class="preview" alt="Bottle photo preview" hidden>
+    <div id="scanStatus" class="status"></div>
+    <div id="scanMatches" class="matches"></div>
+    <div class="tip"><b>Label hard to read?</b> If the label is stylized or the bottle isn't in the catalog yet, send the photo to Grok Bot in chat or by text. It can identify the bottle, look up its community rating and average price, and add it to the catalog.</div>
+    <div class="row end"><button class="btn" id="scanManual" type="button">＋ Add by name instead</button></div>
+  </div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

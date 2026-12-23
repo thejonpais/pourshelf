@@ -1,0 +1,2891 @@
+{
+  "app": "PourShelf",
+  "generated_at": "2026-12-23T18:17:32-05:00",
+  "bottle_count": 95,
+  "refresh_cadence": "weekly",
+  "currency": "USD",
+  "price_basis": "Average US retail price per bottle of the listed size (mostly 750 mL), with a typical low-high range.",
+  "rating_scale": "0.5 to 5.0 in 0.5 increments",
+  "sources": [
+    "12x75.com US online shop prices",
+    "Bourbon Benchmark (bourbonbenchmark.com)",
+    "Whiskybase community ratings",
+    "Agave Matchmaker community ratings",
+    "Rum Ratings community ratings",
+    "Total Wine customer ratings"
+  ],
+  "bottles": [
+    {
+      "id": "buffalo-trace",
+      "name": "Buffalo Trace Kentucky Straight Bourbon",
+      "brand": "Buffalo Trace",
+      "category": "Bourbon & Rye",
+      "substyle": "Kentucky Straight Bourbon",
+      "abv": 45.0,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 82.57/100 (163 ratings)",
+      "avg_price_usd": 26.99,
+      "price_low_usd": 19.95,
+      "price_high_usd": 36.44,
+      "price_source": "12x75 US online shops: median of 21 shops (low $19.95, high $43.99), 2026-12-23",
+      "tasting_notes": [
+        "caramel",
+        "vanilla",
+        "brown sugar",
+        "oak"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "buffalo trace"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "buffalo-trace"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "eagle-rare-10",
+      "name": "Eagle Rare 10 Year",
+      "brand": "Eagle Rare",
+      "category": "Bourbon & Rye",
+      "substyle": "Kentucky Straight Bourbon",
+      "abv": 45.0,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Whiskybase community 84.07/100 (174 ratings)",
+      "avg_price_usd": 59.99,
+      "price_low_usd": 43.95,
+      "price_high_usd": 80.99,
+      "price_source": "12x75 US online shops: median of 19 shops (low $43.95, high $119.94), 2026-12-23; allocated bottle, online prices can run above typical shelf price",
+      "tasting_notes": [
+        "toffee",
+        "orange peel",
+        "oak",
+        "honey"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "eagle rare"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "eagle-rare-10"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "blantons-original",
+      "name": "Blanton's Original Single Barrel",
+      "brand": "Blanton's",
+      "category": "Bourbon & Rye",
+      "substyle": "Single Barrel Bourbon",
+      "abv": 46.5,
+      "size_ml": 750,
+      "community_rating": 4.5,
+      "rating_source": "Whiskybase community 90.0/100 (6 ratings)",
+      "avg_price_usd": 99.99,
+      "price_low_usd": 71.99,
+      "price_high_usd": 134.99,
+      "price_source": "12x75 US online shops: median of 23 shops (low $71.99, high $199.99), 2026-12-23",
+      "tasting_notes": [
+        "caramel",
+        "citrus",
+        "rye spice",
+        "vanilla"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "blantons",
+        "blanton"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "blantons-single-barrel"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "weller-special-reserve",
+      "name": "W.L. Weller Special Reserve",
+      "brand": "Weller",
+      "category": "Bourbon & Rye",
+      "substyle": "Wheated Bourbon",
+      "abv": 45.0,
+      "size_ml": 750,
+      "community_rating": 4.3,
+      "rating_source": "Whiskybase community 85.07/100 (76 ratings)",
+      "avg_price_usd": 55.49,
+      "price_low_usd": 39.99,
+      "price_high_usd": 74.91,
+      "price_source": "12x75 US online shops: median of 12 shops (low $39.99, high $99.97), 2026-12-23; allocated bottle, online prices can run above typical shelf price",
+      "tasting_notes": [
+        "caramel",
+        "vanilla",
+        "honey",
+        "soft wheat"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "weller",
+        "special reserve"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "weller-special-reserve"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "woodford-reserve",
+      "name": "Woodford Reserve Distiller's Select",
+      "brand": "Woodford Reserve",
+      "category": "Bourbon & Rye",
+      "substyle": "Kentucky Straight Bourbon",
+      "abv": 45.2,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 82.04/100 (28 ratings)",
+      "avg_price_usd": 34.99,
+      "price_low_usd": 25.99,
+      "price_high_usd": 47.24,
+      "price_source": "12x75 US online shops: median of 24 shops (low $25.99, high $49.99), 2026-12-23",
+      "tasting_notes": [
+        "dried fruit",
+        "vanilla",
+        "caramel",
+        "spice"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "woodford",
+        "distillers select"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "woodford-reserve"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "woodford-double-oaked",
+      "name": "Woodford Reserve Double Oaked",
+      "brand": "Woodford Reserve",
+      "category": "Bourbon & Rye",
+      "substyle": "Double Oaked Bourbon",
+      "abv": 45.2,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 82.68/100 (52 ratings)",
+      "avg_price_usd": 54.99,
+      "price_low_usd": 43.99,
+      "price_high_usd": 64.99,
+      "price_source": "12x75 US online shops: median of 13 shops (low $43.99, high $64.99), 2026-12-23",
+      "tasting_notes": [
+        "toasted oak",
+        "maple",
+        "dark chocolate",
+        "vanilla"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "woodford double oaked"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "woodford-reserve-double-oaked"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "makers-mark",
+      "name": "Maker's Mark",
+      "brand": "Maker's Mark",
+      "category": "Bourbon & Rye",
+      "substyle": "Wheated Bourbon",
+      "abv": 45.0,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Editorial estimate (no public community score retrieved)",
+      "avg_price_usd": 30.0,
+      "price_low_usd": 25.5,
+      "price_high_usd": 36.0,
+      "price_source": "Bourbon Benchmark market value $30 (MSRP $34), 2026-12-23",
+      "tasting_notes": [
+        "caramel",
+        "vanilla",
+        "wheat",
+        "oak"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "makers mark",
+        "makers"
+      ],
+      "refresh_source": {
+        "type": "bourbonbenchmark",
+        "bb_name": "Maker's Mark"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "knob-creek-9",
+      "name": "Knob Creek 9 Year",
+      "brand": "Knob Creek",
+      "category": "Bourbon & Rye",
+      "substyle": "Small Batch Bourbon",
+      "abv": 50.0,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 81.58/100 (145 ratings)",
+      "avg_price_usd": 24.0,
+      "price_low_usd": 20.4,
+      "price_high_usd": 40.0,
+      "price_source": "Bourbon Benchmark market value $24 (MSRP $40), 2026-12-23",
+      "tasting_notes": [
+        "oak",
+        "peanut",
+        "vanilla",
+        "baking spice"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "knob creek",
+        "knob creek 9"
+      ],
+      "refresh_source": {
+        "type": "bourbonbenchmark",
+        "bb_name": "Knob Creek 9 Year"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "knob-creek-single-barrel-reserve",
+      "name": "Knob Creek Single Barrel Reserve",
+      "brand": "Knob Creek",
+      "category": "Bourbon & Rye",
+      "substyle": "Single Barrel Bourbon",
+      "abv": 60.0,
+      "size_ml": 750,
+      "community_rating": 4.3,
+      "rating_source": "Whiskybase community 85.82/100 (14 ratings)",
+      "avg_price_usd": 48.0,
+      "price_low_usd": 40.8,
+      "price_high_usd": 57.6,
+      "price_source": "Bourbon Benchmark market value $48 (MSRP $50), 2026-12-23",
+      "tasting_notes": [
+        "oak",
+        "caramel",
+        "pepper",
+        "vanilla"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "knob creek single barrel"
+      ],
+      "refresh_source": {
+        "type": "bourbonbenchmark",
+        "bb_name": "Knob Creek Single Barrel Reserve"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "elijah-craig-small-batch",
+      "name": "Elijah Craig Small Batch",
+      "brand": "Elijah Craig",
+      "category": "Bourbon & Rye",
+      "substyle": "Small Batch Bourbon",
+      "abv": 47.0,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 82.46/100 (52 ratings)",
+      "avg_price_usd": 26.0,
+      "price_low_usd": 22.1,
+      "price_high_usd": 35.0,
+      "price_source": "Bourbon Benchmark market value $26 (MSRP $35), 2026-12-23",
+      "tasting_notes": [
+        "caramel",
+        "vanilla",
+        "oak",
+        "baking spice"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "elijah craig"
+      ],
+      "refresh_source": {
+        "type": "bourbonbenchmark",
+        "bb_name": "Elijah Craig Small Batch"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "russells-reserve-10",
+      "name": "Russell's Reserve 10 Year",
+      "brand": "Russell's Reserve",
+      "category": "Bourbon & Rye",
+      "substyle": "Kentucky Straight Bourbon",
+      "abv": 45.0,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Whiskybase community 84.33/100 (5 ratings)",
+      "avg_price_usd": 40.0,
+      "price_low_usd": 34.0,
+      "price_high_usd": 48.0,
+      "price_source": "Bourbon Benchmark market value $40 (MSRP $45), 2026-12-23",
+      "tasting_notes": [
+        "vanilla",
+        "caramel",
+        "oak",
+        "baking spice"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "russells reserve"
+      ],
+      "refresh_source": {
+        "type": "bourbonbenchmark",
+        "bb_name": "Russell's Reserve 10 Year"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "wild-turkey-101",
+      "name": "Wild Turkey 101",
+      "brand": "Wild Turkey",
+      "category": "Bourbon & Rye",
+      "substyle": "Kentucky Straight Bourbon",
+      "abv": 50.5,
+      "size_ml": 750,
+      "community_rating": 4.0,
+      "rating_source": "Whiskybase community 80.75/100 (10 ratings)",
+      "avg_price_usd": 23.0,
+      "price_low_usd": 19.55,
+      "price_high_usd": 28.0,
+      "price_source": "Bourbon Benchmark market value $23 (MSRP $28), 2026-12-23",
+      "tasting_notes": [
+        "caramel",
+        "vanilla",
+        "pepper",
+        "oak"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "wild turkey",
+        "101"
+      ],
+      "refresh_source": {
+        "type": "bourbonbenchmark",
+        "bb_name": "Wild Turkey 101"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "wild-turkey-rare-breed",
+      "name": "Wild Turkey Rare Breed",
+      "brand": "Wild Turkey",
+      "category": "Bourbon & Rye",
+      "substyle": "Barrel Proof Bourbon",
+      "abv": 56.4,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Whiskybase community 84.48/100 (114 ratings)",
+      "avg_price_usd": 46.0,
+      "price_low_usd": 39.1,
+      "price_high_usd": 55.2,
+      "price_source": "Bourbon Benchmark market value $46 (MSRP $55), 2026-12-23",
+      "tasting_notes": [
+        "caramel",
+        "pepper",
+        "oak",
+        "orange"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "rare breed"
+      ],
+      "refresh_source": {
+        "type": "bourbonbenchmark",
+        "bb_name": "Wild Turkey Rare Breed"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "four-roses-small-batch",
+      "name": "Four Roses Small Batch",
+      "brand": "Four Roses",
+      "category": "Bourbon & Rye",
+      "substyle": "Small Batch Bourbon",
+      "abv": 45.0,
+      "size_ml": 750,
+      "community_rating": 4.0,
+      "rating_source": "Whiskybase community 80.68/100 (255 ratings)",
+      "avg_price_usd": 29.0,
+      "price_low_usd": 24.65,
+      "price_high_usd": 37.0,
+      "price_source": "Bourbon Benchmark market value $29 (MSRP $37), 2026-12-23",
+      "tasting_notes": [
+        "floral",
+        "honey",
+        "spice",
+        "red fruit"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "four roses"
+      ],
+      "refresh_source": {
+        "type": "bourbonbenchmark",
+        "bb_name": "Four Roses Small Batch"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "four-roses-single-barrel",
+      "name": "Four Roses Single Barrel",
+      "brand": "Four Roses",
+      "category": "Bourbon & Rye",
+      "substyle": "Single Barrel Bourbon",
+      "abv": 50.0,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 82.77/100 (60 ratings)",
+      "avg_price_usd": 54.0,
+      "price_low_usd": 45.9,
+      "price_high_usd": 64.8,
+      "price_source": "Bourbon Benchmark market value $54 (MSRP $48), 2026-12-23",
+      "tasting_notes": [
+        "ripe fruit",
+        "spice",
+        "oak",
+        "honey"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "four roses single barrel"
+      ],
+      "refresh_source": {
+        "type": "bourbonbenchmark",
+        "bb_name": "Four Roses Single Barrel"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "old-forester-1920",
+      "name": "Old Forester 1920 Prohibition Style",
+      "brand": "Old Forester",
+      "category": "Bourbon & Rye",
+      "substyle": "Kentucky Straight Bourbon",
+      "abv": 57.5,
+      "size_ml": 750,
+      "community_rating": 4.3,
+      "rating_source": "Whiskybase community 86.7/100 (137 ratings)",
+      "avg_price_usd": 55.0,
+      "price_low_usd": 46.75,
+      "price_high_usd": 66.0,
+      "price_source": "Bourbon Benchmark market value $55 (MSRP $60), 2026-12-23",
+      "tasting_notes": [
+        "dark chocolate",
+        "dried fruit",
+        "caramel",
+        "baking spice"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "old forester",
+        "1920"
+      ],
+      "refresh_source": {
+        "type": "bourbonbenchmark",
+        "bb_name": "Old Forester 1920"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "bulleit-bourbon",
+      "name": "Bulleit Bourbon",
+      "brand": "Bulleit",
+      "category": "Bourbon & Rye",
+      "substyle": "High-Rye Bourbon",
+      "abv": 45.0,
+      "size_ml": 750,
+      "community_rating": 4.0,
+      "rating_source": "Whiskybase community 80.23/100 (243 ratings)",
+      "avg_price_usd": 29.99,
+      "price_low_usd": 25.99,
+      "price_high_usd": 33.99,
+      "price_source": "12x75 US online shops: median of 5 shops (low $25.99, high $33.99), 2026-12-23",
+      "tasting_notes": [
+        "vanilla",
+        "oak",
+        "spice",
+        "maple"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "bulleit"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "bulleit-bourbon"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "bulleit-rye",
+      "name": "Bulleit 95 Rye",
+      "brand": "Bulleit",
+      "category": "Bourbon & Rye",
+      "substyle": "Rye Whiskey",
+      "abv": 45.0,
+      "size_ml": 750,
+      "community_rating": 4.0,
+      "rating_source": "Whiskybase community 80.09/100 (477 ratings)",
+      "avg_price_usd": 29.99,
+      "price_low_usd": 25.99,
+      "price_high_usd": 33.99,
+      "price_source": "12x75 US online shops: median of 17 shops (low $25.99, high $33.99), 2026-12-23",
+      "tasting_notes": [
+        "rye spice",
+        "pepper",
+        "honey",
+        "oak"
+      ],
+      "region": "Kentucky/Indiana, USA",
+      "aliases": [
+        "bulleit rye"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "bulleit-rye"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "bulleit-10",
+      "name": "Bulleit 10 Year Bourbon",
+      "brand": "Bulleit",
+      "category": "Bourbon & Rye",
+      "substyle": "Kentucky Straight Bourbon",
+      "abv": 45.6,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Editorial estimate (no public community score retrieved)",
+      "avg_price_usd": 44.99,
+      "price_low_usd": 32.99,
+      "price_high_usd": 59.0,
+      "price_source": "12x75 US online shops: median of 21 shops (low $32.99, high $59.00), 2026-12-23",
+      "tasting_notes": [
+        "oak",
+        "toffee",
+        "dried fruit",
+        "spice"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "bulleit 10"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "bulleit-10-year-bourbon"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "rittenhouse-bib",
+      "name": "Rittenhouse Rye Bottled-in-Bond",
+      "brand": "Rittenhouse",
+      "category": "Bourbon & Rye",
+      "substyle": "Rye Whiskey",
+      "abv": 50.0,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Editorial estimate (Whiskybase match uncertain)",
+      "avg_price_usd": 27.99,
+      "price_low_usd": 21.99,
+      "price_high_usd": 32.99,
+      "price_source": "12x75 US online shops: median of 25 shops (low $21.99, high $32.99), 2026-12-23",
+      "tasting_notes": [
+        "rye spice",
+        "caramel",
+        "pepper",
+        "oak"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "rittenhouse"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "rittenhouse-rye-bib"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "angels-envy",
+      "name": "Angel's Envy Kentucky Straight Bourbon (Port Finish)",
+      "brand": "Angel's Envy",
+      "category": "Bourbon & Rye",
+      "substyle": "Port-Finished Bourbon",
+      "abv": 43.3,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Whiskybase community 84.13/100 (41 ratings)",
+      "avg_price_usd": 42.99,
+      "price_low_usd": 34.99,
+      "price_high_usd": 56.99,
+      "price_source": "12x75 US online shops: median of 16 shops (low $34.99, high $56.99), 2026-12-23",
+      "tasting_notes": [
+        "port wine",
+        "dried fruit",
+        "vanilla",
+        "toffee"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "angels envy"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "angels-envy-bourbon-finished-in-port-wine-barrels"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "basil-hayden",
+      "name": "Basil Hayden's Kentucky Straight Bourbon",
+      "brand": "Basil Hayden's",
+      "category": "Bourbon & Rye",
+      "substyle": "High-Rye Bourbon",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.0,
+      "rating_source": "Whiskybase community 80.78/100 (87 ratings)",
+      "avg_price_usd": 49.99,
+      "price_low_usd": 34.99,
+      "price_high_usd": 59.99,
+      "price_source": "12x75 US online shops: median of 7 shops (low $34.99, high $59.99), 2026-12-23",
+      "tasting_notes": [
+        "pepper",
+        "honey",
+        "light oak",
+        "citrus"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "basil hayden"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "basil-hayden"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "larceny-small-batch",
+      "name": "Larceny Small Batch",
+      "brand": "Larceny",
+      "category": "Bourbon & Rye",
+      "substyle": "Wheated Bourbon",
+      "abv": 46.0,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Editorial estimate (no public community score retrieved)",
+      "avg_price_usd": 27.97,
+      "price_low_usd": 18.99,
+      "price_high_usd": 30.99,
+      "price_source": "12x75 US online shops: median of 18 shops (low $18.99, high $30.99), 2026-12-23",
+      "tasting_notes": [
+        "caramel",
+        "honey",
+        "vanilla",
+        "wheat"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "larceny"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "larceny-small-batch"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "evan-williams-bib",
+      "name": "Evan Williams Bottled-in-Bond",
+      "brand": "Evan Williams",
+      "category": "Bourbon & Rye",
+      "substyle": "Bottled-in-Bond Bourbon",
+      "abv": 50.0,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 81.6/100 (116 ratings)",
+      "avg_price_usd": 20.49,
+      "price_low_usd": 18.99,
+      "price_high_usd": 24.99,
+      "price_source": "12x75 US online shops: median of 16 shops (low $18.99, high $24.99), 2026-12-23",
+      "tasting_notes": [
+        "caramel",
+        "vanilla",
+        "oak",
+        "corn sweetness"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "evan williams",
+        "white label"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "evan-williams-bottled-in-bond-white-label"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "michters-us1-bourbon",
+      "name": "Michter's US*1 Small Batch Bourbon",
+      "brand": "Michter's",
+      "category": "Bourbon & Rye",
+      "substyle": "Small Batch Bourbon",
+      "abv": 45.7,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Whiskybase community 84.46/100 (15 ratings)",
+      "avg_price_usd": 44.99,
+      "price_low_usd": 36.99,
+      "price_high_usd": 55.0,
+      "price_source": "12x75 US online shops: median of 23 shops (low $36.99, high $55.00), 2026-12-23",
+      "tasting_notes": [
+        "caramel",
+        "toffee",
+        "stone fruit",
+        "oak"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "michters"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "michters-us1-bourbon"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "henry-mckenna-10-bib",
+      "name": "Henry McKenna Single Barrel 10 Year Bottled-in-Bond",
+      "brand": "Henry McKenna",
+      "category": "Bourbon & Rye",
+      "substyle": "Single Barrel Bourbon",
+      "abv": 50.0,
+      "size_ml": 750,
+      "community_rating": 4.3,
+      "rating_source": "Whiskybase community 85.89/100 (21 ratings)",
+      "avg_price_usd": 69.99,
+      "price_low_usd": 57.99,
+      "price_high_usd": 94.49,
+      "price_source": "12x75 US online shops: median of 21 shops (low $57.99, high $149.97), 2026-12-23; allocated bottle, online prices can run above typical shelf price",
+      "tasting_notes": [
+        "vanilla",
+        "caramel",
+        "oak",
+        "butterscotch"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "henry mckenna"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "henry-mckenna-single-barrel-10-year-bottled-in-bond"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "1792-small-batch",
+      "name": "1792 Small Batch",
+      "brand": "1792",
+      "category": "Bourbon & Rye",
+      "substyle": "Small Batch Bourbon",
+      "abv": 46.85,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 82.3/100 (157 ratings)",
+      "avg_price_usd": 32.0,
+      "price_low_usd": 27.2,
+      "price_high_usd": 38.4,
+      "price_source": "Bourbon Benchmark market value $32 (MSRP $30), 2026-12-23",
+      "tasting_notes": [
+        "vanilla",
+        "caramel",
+        "spice",
+        "oak"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "1792",
+        "barton"
+      ],
+      "refresh_source": {
+        "type": "bourbonbenchmark",
+        "bb_name": "1792 Small Batch"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "jack-daniels-old-no7",
+      "name": "Jack Daniel's Old No. 7",
+      "brand": "Jack Daniel's",
+      "category": "Bourbon & Rye",
+      "substyle": "Tennessee Whiskey",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 82.18/100 (24 ratings)",
+      "avg_price_usd": 28.0,
+      "price_low_usd": 23.8,
+      "price_high_usd": 33.6,
+      "price_source": "Bourbon Benchmark market value $28 (MSRP $29), 2026-12-23",
+      "tasting_notes": [
+        "banana",
+        "caramel",
+        "charcoal",
+        "vanilla"
+      ],
+      "region": "Tennessee, USA",
+      "aliases": [
+        "jack daniels",
+        "old no 7"
+      ],
+      "refresh_source": {
+        "type": "bourbonbenchmark",
+        "bb_name": "Jack Daniel's Old No. 7"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "jim-beam-white",
+      "name": "Jim Beam Kentucky Straight Bourbon",
+      "brand": "Jim Beam",
+      "category": "Bourbon & Rye",
+      "substyle": "Kentucky Straight Bourbon",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 3.6,
+      "rating_source": "Editorial estimate (no public community score retrieved)",
+      "avg_price_usd": 17.49,
+      "price_low_usd": 14.99,
+      "price_high_usd": 18.99,
+      "price_source": "12x75 US online shops: median of 8 shops (low $14.99, high $18.99), 2026-12-23",
+      "tasting_notes": [
+        "vanilla",
+        "corn",
+        "oak",
+        "light caramel"
+      ],
+      "region": "Kentucky, USA",
+      "aliases": [
+        "jim beam"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "jim-beam-original"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "glenfiddich-12",
+      "name": "Glenfiddich 12 Year Old",
+      "brand": "Glenfiddich",
+      "category": "Whiskey & Scotch",
+      "substyle": "Speyside Single Malt",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Whiskybase community 83.43/100 (81 ratings)",
+      "avg_price_usd": 49.99,
+      "price_low_usd": 30.99,
+      "price_high_usd": 65.0,
+      "price_source": "12x75 US online shops: median of 21 shops (low $30.99, high $65.00), 2026-12-23",
+      "tasting_notes": [
+        "pear",
+        "vanilla",
+        "malt",
+        "oak"
+      ],
+      "region": "Speyside, Scotland",
+      "aliases": [
+        "glenfiddich"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "glenfiddich-12"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "glenlivet-12",
+      "name": "The Glenlivet 12 Year Old",
+      "brand": "The Glenlivet",
+      "category": "Whiskey & Scotch",
+      "substyle": "Speyside Single Malt",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Whiskybase community 83.55/100 (13 ratings)",
+      "avg_price_usd": 49.99,
+      "price_low_usd": 36.99,
+      "price_high_usd": 59.99,
+      "price_source": "12x75 US online shops: median of 17 shops (low $36.99, high $59.99), 2026-12-23",
+      "tasting_notes": [
+        "apple",
+        "vanilla",
+        "floral",
+        "honey"
+      ],
+      "region": "Speyside, Scotland",
+      "aliases": [
+        "glenlivet"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "glenlivet-12"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "macallan-12-double-cask",
+      "name": "The Macallan 12 Year Old Double Cask",
+      "brand": "The Macallan",
+      "category": "Whiskey & Scotch",
+      "substyle": "Speyside Single Malt",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 82.69/100 (288 ratings)",
+      "avg_price_usd": 87.99,
+      "price_low_usd": 69.99,
+      "price_high_usd": 94.99,
+      "price_source": "12x75 US online shops: median of 13 shops (low $69.99, high $94.99), 2026-12-23",
+      "tasting_notes": [
+        "toffee",
+        "citrus",
+        "vanilla",
+        "dried fruit"
+      ],
+      "region": "Speyside, Scotland",
+      "aliases": [
+        "macallan double cask"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "macallan-12-double-cask"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "macallan-12-sherry-oak",
+      "name": "The Macallan 12 Year Old Sherry Oak",
+      "brand": "The Macallan",
+      "category": "Whiskey & Scotch",
+      "substyle": "Sherry-Cask Single Malt",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.3,
+      "rating_source": "Editorial estimate (Whiskybase page did not separate Sherry Oak)",
+      "avg_price_usd": 95.98,
+      "price_low_usd": 86.95,
+      "price_high_usd": 119.99,
+      "price_source": "12x75 US online shops: median of 10 shops (low $86.95, high $119.99), 2026-12-23",
+      "tasting_notes": [
+        "sherry",
+        "dried fruit",
+        "ginger",
+        "oak"
+      ],
+      "region": "Speyside, Scotland",
+      "aliases": [
+        "macallan sherry oak"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "the-macallan-sherry-oak-12-year-old"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "lagavulin-16",
+      "name": "Lagavulin 16 Year Old",
+      "brand": "Lagavulin",
+      "category": "Whiskey & Scotch",
+      "substyle": "Islay Single Malt",
+      "abv": 43.0,
+      "size_ml": 750,
+      "community_rating": 4.5,
+      "rating_source": "Whiskybase community 90.77/100 (178 ratings)",
+      "avg_price_usd": 109.99,
+      "price_low_usd": 76.94,
+      "price_high_usd": 129.99,
+      "price_source": "12x75 US online shops: median of 26 shops (low $76.94, high $129.99), 2026-12-23",
+      "tasting_notes": [
+        "peat smoke",
+        "iodine",
+        "sherry",
+        "dried fruit"
+      ],
+      "region": "Islay, Scotland",
+      "aliases": [
+        "lagavulin"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "lagavulin-16"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "laphroaig-10",
+      "name": "Laphroaig 10 Year Old",
+      "brand": "Laphroaig",
+      "category": "Whiskey & Scotch",
+      "substyle": "Islay Single Malt",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.5,
+      "rating_source": "Whiskybase community 90.87/100 (261 ratings)",
+      "avg_price_usd": 60.0,
+      "price_low_usd": 48.05,
+      "price_high_usd": 81.0,
+      "price_source": "12x75 US online shops: median of 16 shops (low $48.05, high $84.99), 2026-12-23",
+      "tasting_notes": [
+        "peat smoke",
+        "iodine",
+        "seaweed",
+        "medicinal"
+      ],
+      "region": "Islay, Scotland",
+      "aliases": [
+        "laphroaig"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "laphroaig-10"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "ardbeg-10",
+      "name": "Ardbeg 10 Year Old",
+      "brand": "Ardbeg",
+      "category": "Whiskey & Scotch",
+      "substyle": "Islay Single Malt",
+      "abv": 46.0,
+      "size_ml": 750,
+      "community_rating": 4.6,
+      "rating_source": "Whiskybase community 92.55/100 (15 ratings)",
+      "avg_price_usd": 69.99,
+      "price_low_usd": 54.93,
+      "price_high_usd": 94.49,
+      "price_source": "12x75 US online shops: median of 23 shops (low $54.93, high $96.99), 2026-12-23",
+      "tasting_notes": [
+        "peat smoke",
+        "citrus",
+        "pepper",
+        "tar"
+      ],
+      "region": "Islay, Scotland",
+      "aliases": [
+        "ardbeg"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "ardbeg-10"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "johnnie-walker-black",
+      "name": "Johnnie Walker Black Label 12 Year",
+      "brand": "Johnnie Walker",
+      "category": "Whiskey & Scotch",
+      "substyle": "Blended Scotch",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 82.29/100 (27 ratings)",
+      "avg_price_usd": 34.99,
+      "price_low_usd": 22.99,
+      "price_high_usd": 47.24,
+      "price_source": "12x75 US online shops: median of 10 shops (low $22.99, high $49.99), 2026-12-23",
+      "tasting_notes": [
+        "smoke",
+        "dried fruit",
+        "vanilla",
+        "spice"
+      ],
+      "region": "Scotland",
+      "aliases": [
+        "johnnie walker",
+        "black label"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "johnnie-walker-black-12"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "johnnie-walker-blue",
+      "name": "Johnnie Walker Blue Label",
+      "brand": "Johnnie Walker",
+      "category": "Whiskey & Scotch",
+      "substyle": "Blended Scotch",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Whiskybase community 83.95/100 (24 ratings)",
+      "avg_price_usd": 200.99,
+      "price_low_usd": 169.97,
+      "price_high_usd": 271.34,
+      "price_source": "12x75 US online shops: median of 23 shops (low $169.97, high $279.99), 2026-12-23",
+      "tasting_notes": [
+        "honey",
+        "hazelnut",
+        "smoke",
+        "dark chocolate"
+      ],
+      "region": "Scotland",
+      "aliases": [
+        "blue label"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "johnnie-walker-blue"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "balvenie-doublewood-12",
+      "name": "The Balvenie DoubleWood 12 Year Old",
+      "brand": "The Balvenie",
+      "category": "Whiskey & Scotch",
+      "substyle": "Speyside Single Malt",
+      "abv": 43.0,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 82.42/100 (295 ratings)",
+      "avg_price_usd": 79.99,
+      "price_low_usd": 69.99,
+      "price_high_usd": 94.99,
+      "price_source": "12x75 US online shops: median of 12 shops (low $69.99, high $94.99), 2026-12-23",
+      "tasting_notes": [
+        "honey",
+        "sherry",
+        "vanilla",
+        "nutmeg"
+      ],
+      "region": "Speyside, Scotland",
+      "aliases": [
+        "balvenie",
+        "doublewood"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "the-balvenie-doublewood-12-year"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "monkey-shoulder",
+      "name": "Monkey Shoulder",
+      "brand": "Monkey Shoulder",
+      "category": "Whiskey & Scotch",
+      "substyle": "Blended Malt Scotch",
+      "abv": 43.0,
+      "size_ml": 750,
+      "community_rating": 3.9,
+      "rating_source": "Whiskybase community 78.95/100 (325 ratings)",
+      "avg_price_usd": 34.99,
+      "price_low_usd": 22.99,
+      "price_high_usd": 45.0,
+      "price_source": "12x75 US online shops: median of 23 shops (low $22.99, high $45.00), 2026-12-23",
+      "tasting_notes": [
+        "vanilla",
+        "orange",
+        "honey",
+        "malt"
+      ],
+      "region": "Scotland",
+      "aliases": [
+        "monkey shoulder"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "monkey-shoulder-blended-malt-scotch-whiskey"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "oban-14",
+      "name": "Oban 14 Year Old",
+      "brand": "Oban",
+      "category": "Whiskey & Scotch",
+      "substyle": "West Highland Single Malt",
+      "abv": 43.0,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 82.0/100 (2920 ratings)",
+      "avg_price_usd": 99.99,
+      "price_low_usd": 74.99,
+      "price_high_usd": 122.63,
+      "price_source": "12x75 US online shops: median of 25 shops (low $74.99, high $122.63), 2026-12-23",
+      "tasting_notes": [
+        "sea salt",
+        "orange",
+        "smoke",
+        "honey"
+      ],
+      "region": "Highlands, Scotland",
+      "aliases": [
+        "oban"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "oban-14-year"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "talisker-10",
+      "name": "Talisker 10 Year Old",
+      "brand": "Talisker",
+      "category": "Whiskey & Scotch",
+      "substyle": "Island Single Malt",
+      "abv": 45.8,
+      "size_ml": 750,
+      "community_rating": 4.4,
+      "rating_source": "Whiskybase community 88.66/100 (195 ratings)",
+      "avg_price_usd": 69.99,
+      "price_low_usd": 56.1,
+      "price_high_usd": 93.0,
+      "price_source": "12x75 US online shops: median of 26 shops (low $56.10, high $93.00), 2026-12-23",
+      "tasting_notes": [
+        "pepper",
+        "sea salt",
+        "smoke",
+        "maritime"
+      ],
+      "region": "Isle of Skye, Scotland",
+      "aliases": [
+        "talisker"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "talisker-10"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "highland-park-12",
+      "name": "Highland Park 12 Year Old",
+      "brand": "Highland Park",
+      "category": "Whiskey & Scotch",
+      "substyle": "Island Single Malt",
+      "abv": 43.0,
+      "size_ml": 750,
+      "community_rating": 4.5,
+      "rating_source": "Whiskybase community 89.46/100 (136 ratings)",
+      "avg_price_usd": 64.99,
+      "price_low_usd": 45.99,
+      "price_high_usd": 74.99,
+      "price_source": "12x75 US online shops: median of 22 shops (low $45.99, high $74.99), 2026-12-23",
+      "tasting_notes": [
+        "heather honey",
+        "light smoke",
+        "malt",
+        "sherry"
+      ],
+      "region": "Orkney, Scotland",
+      "aliases": [
+        "highland park"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "highland-park-12-year"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "jameson-original",
+      "name": "Jameson Irish Whiskey",
+      "brand": "Jameson",
+      "category": "Whiskey & Scotch",
+      "substyle": "Blended Irish Whiskey",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 3.6,
+      "rating_source": "Whiskybase community 72.61/100 (888 ratings)",
+      "avg_price_usd": 28.99,
+      "price_low_usd": 16.99,
+      "price_high_usd": 39.14,
+      "price_source": "12x75 US online shops: median of 24 shops (low $16.99, high $44.99), 2026-12-23",
+      "tasting_notes": [
+        "vanilla",
+        "light spice",
+        "apple",
+        "smooth"
+      ],
+      "region": "Ireland",
+      "aliases": [
+        "jameson"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "jameson-original"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "redbreast-12",
+      "name": "Redbreast 12 Year Old",
+      "brand": "Redbreast",
+      "category": "Whiskey & Scotch",
+      "substyle": "Single Pot Still Irish",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.4,
+      "rating_source": "Whiskybase community 87.81/100 (255 ratings)",
+      "avg_price_usd": 71.98,
+      "price_low_usd": 49.99,
+      "price_high_usd": 97.17,
+      "price_source": "12x75 US online shops: median of 26 shops (low $49.99, high $100.00), 2026-12-23",
+      "tasting_notes": [
+        "dried fruit",
+        "spice",
+        "sherry",
+        "nutty"
+      ],
+      "region": "Ireland",
+      "aliases": [
+        "redbreast"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "redbreast-12"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "green-spot",
+      "name": "Green Spot Single Pot Still",
+      "brand": "Green Spot",
+      "category": "Whiskey & Scotch",
+      "substyle": "Single Pot Still Irish",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.1,
+      "rating_source": "Whiskybase community 81.77/100 (732 ratings)",
+      "avg_price_usd": 59.99,
+      "price_low_usd": 47.99,
+      "price_high_usd": 72.0,
+      "price_source": "12x75 US online shops: median of 18 shops (low $47.99, high $72.00), 2026-12-23",
+      "tasting_notes": [
+        "green apple",
+        "barley",
+        "spice",
+        "honey"
+      ],
+      "region": "Ireland",
+      "aliases": [
+        "green spot"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "green-spot"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "hibiki-harmony",
+      "name": "Hibiki Japanese Harmony",
+      "brand": "Hibiki",
+      "category": "Whiskey & Scotch",
+      "substyle": "Japanese Blended Whisky",
+      "abv": 43.0,
+      "size_ml": 750,
+      "community_rating": 4.4,
+      "rating_source": "Whiskybase community 87.72/100 (129 ratings)",
+      "avg_price_usd": 99.96,
+      "price_low_usd": 74.99,
+      "price_high_usd": 129.99,
+      "price_source": "12x75 US online shops: median of 30 shops (low $74.99, high $129.99), 2026-12-23",
+      "tasting_notes": [
+        "honey",
+        "orange peel",
+        "white chocolate",
+        "mizunara"
+      ],
+      "region": "Japan",
+      "aliases": [
+        "hibiki",
+        "harmony"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "hibiki-japanese-harmony"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "yamazaki-distillers-reserve",
+      "name": "Yamazaki Distiller's Reserve",
+      "brand": "Yamazaki",
+      "category": "Whiskey & Scotch",
+      "substyle": "Japanese Single Malt",
+      "abv": 43.0,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Whiskybase community 83.18/100 (757 ratings)",
+      "avg_price_usd": 99.99,
+      "price_low_usd": 74.99,
+      "price_high_usd": 129.99,
+      "price_source": "12x75 US online shops: median of 16 shops (low $74.99, high $129.99), 2026-12-23",
+      "tasting_notes": [
+        "strawberry",
+        "red berries",
+        "mizunara",
+        "vanilla"
+      ],
+      "region": "Japan",
+      "aliases": [
+        "yamazaki"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "yamazaki-distillers-reserve"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "suntory-toki",
+      "name": "Suntory Toki",
+      "brand": "Suntory",
+      "category": "Whiskey & Scotch",
+      "substyle": "Japanese Blended Whisky",
+      "abv": 43.0,
+      "size_ml": 750,
+      "community_rating": 3.9,
+      "rating_source": "Whiskybase community 78.39/100 (443 ratings)",
+      "avg_price_usd": 39.98,
+      "price_low_usd": 26.95,
+      "price_high_usd": 45.0,
+      "price_source": "12x75 US online shops: median of 26 shops (low $26.95, high $45.00), 2026-12-23",
+      "tasting_notes": [
+        "green apple",
+        "honey",
+        "basil",
+        "light"
+      ],
+      "region": "Japan",
+      "aliases": [
+        "toki",
+        "suntory"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "suntory-toki"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "nikka-from-the-barrel",
+      "name": "Nikka From The Barrel",
+      "brand": "Nikka",
+      "category": "Whiskey & Scotch",
+      "substyle": "Japanese Blended Whisky",
+      "abv": 51.4,
+      "size_ml": 500,
+      "community_rating": 4.2,
+      "rating_source": "Whiskybase community 84.84/100 (73 ratings)",
+      "avg_price_usd": 74.99,
+      "price_low_usd": 52.99,
+      "price_high_usd": 101.24,
+      "price_source": "12x75 US online shops: median of 16 shops (low $52.99, high $124.95), 2026-12-23",
+      "tasting_notes": [
+        "caramel",
+        "spice",
+        "oak",
+        "toffee"
+      ],
+      "region": "Japan",
+      "aliases": [
+        "nikka",
+        "from the barrel"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "nikka-from-the-barrel"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "espolon-blanco",
+      "name": "Espolòn Blanco",
+      "brand": "Espolòn",
+      "category": "Tequila & Mezcal",
+      "substyle": "Blanco Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 3.9,
+      "rating_source": "Agave Matchmaker community 77/100 (2,385 ratings)",
+      "avg_price_usd": 32.49,
+      "price_low_usd": 23.99,
+      "price_high_usd": 43.86,
+      "price_source": "12x75 US online shops: median of 24 shops (low $23.99, high $43.94), 2026-12-23",
+      "tasting_notes": [
+        "agave",
+        "citrus",
+        "pepper",
+        "herbal"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "espolon"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "espolon-blanco"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "espolon-reposado",
+      "name": "Espolòn Reposado",
+      "brand": "Espolòn",
+      "category": "Tequila & Mezcal",
+      "substyle": "Reposado Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 3.9,
+      "rating_source": "Agave Matchmaker community 78/100 (1,837 ratings)",
+      "avg_price_usd": 33.99,
+      "price_low_usd": 23.99,
+      "price_high_usd": 45.89,
+      "price_source": "12x75 US online shops: median of 24 shops (low $23.99, high $46.04), 2026-12-23",
+      "tasting_notes": [
+        "agave",
+        "vanilla",
+        "oak",
+        "caramel"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "espolon reposado"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "espolon-reposado"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "casamigos-blanco",
+      "name": "Casamigos Blanco",
+      "brand": "Casamigos",
+      "category": "Tequila & Mezcal",
+      "substyle": "Blanco Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 3.7,
+      "rating_source": "Agave Matchmaker community 74/100 (3,151 ratings)",
+      "avg_price_usd": 48.99,
+      "price_low_usd": 29.99,
+      "price_high_usd": 66.14,
+      "price_source": "12x75 US online shops: median of 28 shops (low $29.99, high $68.27), 2026-12-23",
+      "tasting_notes": [
+        "vanilla",
+        "citrus",
+        "sweet agave",
+        "smooth"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "casamigos"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "casamigos-blanco"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "casamigos-reposado",
+      "name": "Casamigos Reposado",
+      "brand": "Casamigos",
+      "category": "Tequila & Mezcal",
+      "substyle": "Reposado Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.0,
+      "rating_source": "Agave Matchmaker community 79/100 (3,482 ratings)",
+      "avg_price_usd": 51.99,
+      "price_low_usd": 31.99,
+      "price_high_usd": 61.99,
+      "price_source": "12x75 US online shops: median of 26 shops (low $31.99, high $61.99), 2026-12-23",
+      "tasting_notes": [
+        "caramel",
+        "cocoa",
+        "oak",
+        "vanilla"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "casamigos reposado"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "casamigos-reposado"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "don-julio-blanco",
+      "name": "Don Julio Blanco",
+      "brand": "Don Julio",
+      "category": "Tequila & Mezcal",
+      "substyle": "Blanco Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 3.9,
+      "rating_source": "Agave Matchmaker community 77/100 (2,928 ratings)",
+      "avg_price_usd": 50.07,
+      "price_low_usd": 33.99,
+      "price_high_usd": 59.99,
+      "price_source": "12x75 US online shops: median of 23 shops (low $33.99, high $59.99), 2026-12-23",
+      "tasting_notes": [
+        "agave",
+        "citrus",
+        "pepper",
+        "crisp"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "don julio"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "don-julio-blanco"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "don-julio-reposado",
+      "name": "Don Julio Reposado",
+      "brand": "Don Julio",
+      "category": "Tequila & Mezcal",
+      "substyle": "Reposado Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.0,
+      "rating_source": "Agave Matchmaker community 81/100 (2,301 ratings)",
+      "avg_price_usd": 58.49,
+      "price_low_usd": 41.99,
+      "price_high_usd": 64.99,
+      "price_source": "12x75 US online shops: median of 20 shops (low $41.99, high $64.99), 2026-12-23",
+      "tasting_notes": [
+        "agave",
+        "oak",
+        "caramel",
+        "cinnamon"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "don julio reposado"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "don-julio-reposado"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "don-julio-1942",
+      "name": "Don Julio 1942 Añejo",
+      "brand": "Don Julio",
+      "category": "Tequila & Mezcal",
+      "substyle": "Añejo Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Agave Matchmaker community 85/100 (5,196 ratings)",
+      "avg_price_usd": 159.99,
+      "price_low_usd": 139.99,
+      "price_high_usd": 214.99,
+      "price_source": "12x75 US online shops: median of 13 shops (low $139.99, high $214.99), 2026-12-23",
+      "tasting_notes": [
+        "caramel",
+        "oak",
+        "chocolate",
+        "vanilla"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "1942",
+        "don julio 1942"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "don-julio-1942"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "clase-azul-reposado",
+      "name": "Clase Azul Reposado",
+      "brand": "Clase Azul",
+      "category": "Tequila & Mezcal",
+      "substyle": "Reposado Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Agave Matchmaker community 84/100 (4,979 ratings)",
+      "avg_price_usd": 169.99,
+      "price_low_usd": 139.99,
+      "price_high_usd": 199.99,
+      "price_source": "12x75 US online shops: median of 25 shops (low $139.99, high $199.99), 2026-12-23",
+      "tasting_notes": [
+        "vanilla",
+        "caramel",
+        "hazelnut",
+        "cinnamon"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "clase azul"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "clase-azul-reposado"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "fortaleza-blanco",
+      "name": "Fortaleza Blanco",
+      "brand": "Fortaleza",
+      "category": "Tequila & Mezcal",
+      "substyle": "Blanco Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.5,
+      "rating_source": "Agave Matchmaker community 90/100 (6,539 ratings)",
+      "avg_price_usd": 125.0,
+      "price_low_usd": 95.0,
+      "price_high_usd": 168.75,
+      "price_source": "12x75 US online shops: median of 21 shops (low $95.00, high $199.99), 2026-12-23; allocated bottle, online prices can run above typical shelf price",
+      "tasting_notes": [
+        "cooked agave",
+        "olive",
+        "pepper",
+        "earthy"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "fortaleza",
+        "los abuelos"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "fortaleza-blanco"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "patron-silver",
+      "name": "Patrón Silver",
+      "brand": "Patrón",
+      "category": "Tequila & Mezcal",
+      "substyle": "Blanco Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 3.7,
+      "rating_source": "Agave Matchmaker community 74/100 (3,819 ratings)",
+      "avg_price_usd": 39.49,
+      "price_low_usd": 31.99,
+      "price_high_usd": 49.99,
+      "price_source": "12x75 US online shops: median of 8 shops (low $31.99, high $49.99), 2026-12-23",
+      "tasting_notes": [
+        "agave",
+        "citrus",
+        "pepper",
+        "smooth"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "patron"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "patron-silver"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "patron-reposado",
+      "name": "Patrón Reposado",
+      "brand": "Patrón",
+      "category": "Tequila & Mezcal",
+      "substyle": "Reposado Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 3.7,
+      "rating_source": "Agave Matchmaker community 74/100 (1,317 ratings)",
+      "avg_price_usd": 44.49,
+      "price_low_usd": 36.99,
+      "price_high_usd": 54.99,
+      "price_source": "12x75 US online shops: median of 10 shops (low $36.99, high $54.99), 2026-12-23",
+      "tasting_notes": [
+        "oak",
+        "agave",
+        "honey",
+        "vanilla"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "patron reposado"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "patron-reposado"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "tequila-ocho-plata",
+      "name": "Tequila Ocho Plata",
+      "brand": "Tequila Ocho",
+      "category": "Tequila & Mezcal",
+      "substyle": "Blanco Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.5,
+      "rating_source": "Agave Matchmaker community 90/100 (305 ratings)",
+      "avg_price_usd": 44.99,
+      "price_low_usd": 34.99,
+      "price_high_usd": 60.0,
+      "price_source": "12x75 US online shops: median of 22 shops (low $34.99, high $60.00), 2026-12-23",
+      "tasting_notes": [
+        "agave",
+        "minerals",
+        "citrus",
+        "pepper"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "ocho",
+        "tequila ocho"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "tequila-ocho-plata"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "herradura-reposado",
+      "name": "Herradura Reposado",
+      "brand": "Herradura",
+      "category": "Tequila & Mezcal",
+      "substyle": "Reposado Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 3.9,
+      "rating_source": "Agave Matchmaker community 78/100 (1,688 ratings)",
+      "avg_price_usd": 46.99,
+      "price_low_usd": 31.99,
+      "price_high_usd": 54.59,
+      "price_source": "12x75 US online shops: median of 24 shops (low $31.99, high $54.59), 2026-12-23",
+      "tasting_notes": [
+        "cooked agave",
+        "oak",
+        "vanilla",
+        "spice"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "herradura"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "herradura-reposado"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "el-tesoro-reposado",
+      "name": "El Tesoro Reposado",
+      "brand": "El Tesoro",
+      "category": "Tequila & Mezcal",
+      "substyle": "Reposado Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.4,
+      "rating_source": "Agave Matchmaker community 88/100 (635 ratings)",
+      "avg_price_usd": 69.99,
+      "price_low_usd": 42.99,
+      "price_high_usd": 84.99,
+      "price_source": "12x75 US online shops: median of 28 shops (low $42.99, high $84.99), 2026-12-23",
+      "tasting_notes": [
+        "agave",
+        "oak",
+        "cinnamon",
+        "citrus"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "el tesoro"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "el-tesoro-reposado"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "olmeca-altos-plata",
+      "name": "Olmeca Altos Plata",
+      "brand": "Olmeca Altos",
+      "category": "Tequila & Mezcal",
+      "substyle": "Blanco Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.0,
+      "rating_source": "Agave Matchmaker community 81/100 (1,889 ratings)",
+      "avg_price_usd": 29.0,
+      "price_low_usd": 17.99,
+      "price_high_usd": 39.15,
+      "price_source": "12x75 US online shops: median of 18 shops (low $17.99, high $39.99), 2026-12-23",
+      "tasting_notes": [
+        "agave",
+        "citrus",
+        "pepper",
+        "herbal"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "altos",
+        "olmeca"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "olmeca-altos-plata"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "lalo-blanco",
+      "name": "LALO Blanco",
+      "brand": "LALO",
+      "category": "Tequila & Mezcal",
+      "substyle": "Blanco Tequila",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.3,
+      "rating_source": "Agave Matchmaker community 87/100 (4,484 ratings)",
+      "avg_price_usd": 47.99,
+      "price_low_usd": 37.99,
+      "price_high_usd": 54.99,
+      "price_source": "12x75 US online shops: median of 29 shops (low $37.99, high $54.99), 2026-12-23",
+      "tasting_notes": [
+        "agave",
+        "citrus",
+        "minerals",
+        "clean"
+      ],
+      "region": "Jalisco, Mexico",
+      "aliases": [
+        "lalo"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "lalo-blanco"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "del-maguey-vida",
+      "name": "Del Maguey Vida Mezcal",
+      "brand": "Del Maguey",
+      "category": "Tequila & Mezcal",
+      "substyle": "Espadín Mezcal",
+      "abv": 42.0,
+      "size_ml": 750,
+      "community_rating": 4.0,
+      "rating_source": "Editorial estimate (no public community score retrieved)",
+      "avg_price_usd": 39.99,
+      "price_low_usd": 32.99,
+      "price_high_usd": 49.99,
+      "price_source": "12x75 US online shops: median of 20 shops (low $32.99, high $49.99), 2026-12-23",
+      "tasting_notes": [
+        "smoke",
+        "agave",
+        "citrus",
+        "earth"
+      ],
+      "region": "Oaxaca, Mexico",
+      "aliases": [
+        "vida",
+        "del maguey"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "del-maguey-vida-mezcal"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "montelobos-espadin",
+      "name": "Montelobos Espadín Mezcal",
+      "brand": "Montelobos",
+      "category": "Tequila & Mezcal",
+      "substyle": "Espadín Mezcal",
+      "abv": 43.2,
+      "size_ml": 750,
+      "community_rating": 4.2,
+      "rating_source": "Editorial estimate (no public community score retrieved)",
+      "avg_price_usd": 48.49,
+      "price_low_usd": 35.99,
+      "price_high_usd": 54.99,
+      "price_source": "12x75 US online shops: median of 14 shops (low $35.99, high $54.99), 2026-12-23",
+      "tasting_notes": [
+        "smoke",
+        "herbal",
+        "agave",
+        "pepper"
+      ],
+      "region": "Oaxaca, Mexico",
+      "aliases": [
+        "montelobos"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "montelobos-espadin-mezcal"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "bacardi-superior",
+      "name": "Bacardi Superior White Rum",
+      "brand": "Bacardi",
+      "category": "Rum",
+      "substyle": "White Rum",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 1.8,
+      "rating_source": "Rum Ratings community 3.5/10 (773 ratings)",
+      "avg_price_usd": 15.99,
+      "price_low_usd": 12.99,
+      "price_high_usd": 21.59,
+      "price_source": "12x75 US online shops: median of 15 shops (low $12.99, high $21.95), 2026-12-23",
+      "tasting_notes": [
+        "light",
+        "vanilla",
+        "almond",
+        "clean"
+      ],
+      "region": "Puerto Rico",
+      "aliases": [
+        "bacardi"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "bacardi-superior"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "zacapa-23",
+      "name": "Ron Zacapa Centenario 23",
+      "brand": "Zacapa",
+      "category": "Rum",
+      "substyle": "Aged Solera Rum",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 3.7,
+      "rating_source": "Rum Ratings community 7.4/10 (2,412 ratings)",
+      "avg_price_usd": 57.99,
+      "price_low_usd": 52.95,
+      "price_high_usd": 61.99,
+      "price_source": "12x75 US online shops: median of 8 shops (low $52.95, high $61.99), 2026-12-23",
+      "tasting_notes": [
+        "caramel",
+        "dried fruit",
+        "chocolate",
+        "sweet"
+      ],
+      "region": "Guatemala",
+      "aliases": [
+        "zacapa"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "zacapa-23"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "appleton-signature",
+      "name": "Appleton Estate Signature",
+      "brand": "Appleton Estate",
+      "category": "Rum",
+      "substyle": "Aged Jamaican Rum",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 3.0,
+      "rating_source": "Rum Ratings community 5.9/10 (447 ratings)",
+      "avg_price_usd": 24.99,
+      "price_low_usd": 19.99,
+      "price_high_usd": 33.74,
+      "price_source": "12x75 US online shops: median of 14 shops (low $19.99, high $36.99), 2026-12-23",
+      "tasting_notes": [
+        "orange peel",
+        "molasses",
+        "oak",
+        "spice"
+      ],
+      "region": "Jamaica",
+      "aliases": [
+        "appleton"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "appleton-estate-signature"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "mount-gay-eclipse",
+      "name": "Mount Gay Eclipse",
+      "brand": "Mount Gay",
+      "category": "Rum",
+      "substyle": "Aged Barbados Rum",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 3.1,
+      "rating_source": "Rum Ratings community 6.3/10 (507 ratings)",
+      "avg_price_usd": 24.99,
+      "price_low_usd": 18.99,
+      "price_high_usd": 30.99,
+      "price_source": "12x75 US online shops: median of 14 shops (low $18.99, high $30.99), 2026-12-23",
+      "tasting_notes": [
+        "banana",
+        "vanilla",
+        "oak",
+        "caramel"
+      ],
+      "region": "Barbados",
+      "aliases": [
+        "mount gay"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "mount-gay-eclipse"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "diplomatico-reserva-exclusiva",
+      "name": "Diplomático Reserva Exclusiva",
+      "brand": "Diplomático",
+      "category": "Rum",
+      "substyle": "Aged Rum",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.0,
+      "rating_source": "Rum Ratings community 7.9/10 (3,166 ratings)",
+      "avg_price_usd": 42.4,
+      "price_low_usd": 32.99,
+      "price_high_usd": 49.99,
+      "price_source": "12x75 US online shops: median of 25 shops (low $32.99, high $49.99), 2026-12-23",
+      "tasting_notes": [
+        "toffee",
+        "dark chocolate",
+        "orange",
+        "sweet"
+      ],
+      "region": "Venezuela",
+      "aliases": [
+        "diplomatico"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "diplomatico-reserva-exclusiva"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "hendricks",
+      "name": "Hendrick's Gin",
+      "brand": "Hendrick's",
+      "category": "Gin",
+      "substyle": "Contemporary Gin",
+      "abv": 41.4,
+      "size_ml": 750,
+      "community_rating": 4.8,
+      "rating_source": "Total Wine customer rating 4.8/5 (705 reviews)",
+      "avg_price_usd": 39.97,
+      "price_low_usd": 27.99,
+      "price_high_usd": 44.99,
+      "price_source": "12x75 US online shops: median of 14 shops (low $27.99, high $44.99), 2026-12-23",
+      "tasting_notes": [
+        "cucumber",
+        "rose",
+        "juniper",
+        "citrus"
+      ],
+      "region": "Scotland",
+      "aliases": [
+        "hendricks"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "hendricks"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "tanqueray-london-dry",
+      "name": "Tanqueray London Dry Gin",
+      "brand": "Tanqueray",
+      "category": "Gin",
+      "substyle": "London Dry Gin",
+      "abv": 47.3,
+      "size_ml": 750,
+      "community_rating": 4.8,
+      "rating_source": "Total Wine customer rating 4.8/5 (1,057 reviews)",
+      "avg_price_usd": 26.99,
+      "price_low_usd": 20.99,
+      "price_high_usd": 34.99,
+      "price_source": "12x75 US online shops: median of 17 shops (low $20.99, high $34.99), 2026-12-23",
+      "tasting_notes": [
+        "juniper",
+        "coriander",
+        "dry",
+        "citrus"
+      ],
+      "region": "England",
+      "aliases": [
+        "tanqueray"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "tanqueray-london-dry"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "tanqueray-no-ten",
+      "name": "Tanqueray No. Ten",
+      "brand": "Tanqueray",
+      "category": "Gin",
+      "substyle": "London Dry Gin",
+      "abv": 47.3,
+      "size_ml": 750,
+      "community_rating": 4.8,
+      "rating_source": "Total Wine customer rating 4.8/5 (247 reviews)",
+      "avg_price_usd": 38.99,
+      "price_low_usd": 29.99,
+      "price_high_usd": 44.46,
+      "price_source": "12x75 US online shops: median of 14 shops (low $29.99, high $44.46), 2026-12-23",
+      "tasting_notes": [
+        "grapefruit",
+        "lime",
+        "juniper",
+        "chamomile"
+      ],
+      "region": "England",
+      "aliases": [
+        "tanqueray no ten",
+        "no ten"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "tanqueray-no-ten"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "bombay-sapphire",
+      "name": "Bombay Sapphire",
+      "brand": "Bombay Sapphire",
+      "category": "Gin",
+      "substyle": "London Dry Gin",
+      "abv": 47.0,
+      "size_ml": 750,
+      "community_rating": 4.8,
+      "rating_source": "Total Wine customer rating 4.8/5 (986 reviews)",
+      "avg_price_usd": 25.0,
+      "price_low_usd": 22.99,
+      "price_high_usd": 33.75,
+      "price_source": "12x75 US online shops: median of 15 shops (low $22.99, high $35.29), 2026-12-23",
+      "tasting_notes": [
+        "juniper",
+        "citrus",
+        "coriander",
+        "floral"
+      ],
+      "region": "England",
+      "aliases": [
+        "bombay",
+        "sapphire"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "bombay-sapphire"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "beefeater-london-dry",
+      "name": "Beefeater London Dry Gin",
+      "brand": "Beefeater",
+      "category": "Gin",
+      "substyle": "London Dry Gin",
+      "abv": 44.0,
+      "size_ml": 750,
+      "community_rating": 4.6,
+      "rating_source": "Total Wine customer rating 4.6/5 (513 reviews)",
+      "avg_price_usd": 22.99,
+      "price_low_usd": 17.99,
+      "price_high_usd": 31.04,
+      "price_source": "12x75 US online shops: median of 24 shops (low $17.99, high $34.00), 2026-12-23",
+      "tasting_notes": [
+        "juniper",
+        "citrus",
+        "angelica",
+        "dry"
+      ],
+      "region": "England",
+      "aliases": [
+        "beefeater"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "beefeater-london-dry"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "botanist-islay",
+      "name": "The Botanist Islay Dry Gin",
+      "brand": "The Botanist",
+      "category": "Gin",
+      "substyle": "Contemporary Gin",
+      "abv": 46.0,
+      "size_ml": 750,
+      "community_rating": 4.9,
+      "rating_source": "Total Wine customer rating 4.9/5 (707 reviews)",
+      "avg_price_usd": 39.97,
+      "price_low_usd": 30.99,
+      "price_high_usd": 45.99,
+      "price_source": "12x75 US online shops: median of 21 shops (low $30.99, high $45.99), 2026-12-23",
+      "tasting_notes": [
+        "herbal",
+        "juniper",
+        "floral",
+        "citrus"
+      ],
+      "region": "Islay, Scotland",
+      "aliases": [
+        "botanist"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "the-botanist-islay-dry"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "plymouth-gin",
+      "name": "Plymouth Gin",
+      "brand": "Plymouth",
+      "category": "Gin",
+      "substyle": "Plymouth Gin",
+      "abv": 41.2,
+      "size_ml": 750,
+      "community_rating": 4.8,
+      "rating_source": "Total Wine customer rating 4.8/5 (129 reviews)",
+      "avg_price_usd": 36.99,
+      "price_low_usd": 28.99,
+      "price_high_usd": 41.99,
+      "price_source": "12x75 US online shops: median of 14 shops (low $28.99, high $41.99), 2026-12-23",
+      "tasting_notes": [
+        "earthy",
+        "juniper",
+        "citrus",
+        "soft"
+      ],
+      "region": "England",
+      "aliases": [
+        "plymouth"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "plymouth-original-gin"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "aviation-gin",
+      "name": "Aviation American Gin",
+      "brand": "Aviation",
+      "category": "Gin",
+      "substyle": "American Gin",
+      "abv": 42.0,
+      "size_ml": 750,
+      "community_rating": 4.3,
+      "rating_source": "Editorial estimate (no public community score retrieved)",
+      "avg_price_usd": 26.99,
+      "price_low_usd": 9.99,
+      "price_high_usd": 36.44,
+      "price_source": "12x75 US online shops: median of 25 shops (low $9.99, high $43.50), 2026-12-23",
+      "tasting_notes": [
+        "lavender",
+        "sarsaparilla",
+        "juniper",
+        "citrus"
+      ],
+      "region": "Oregon, USA",
+      "aliases": [
+        "aviation"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "aviation-american-gin"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "roku-gin",
+      "name": "Roku Japanese Craft Gin",
+      "brand": "Roku",
+      "category": "Gin",
+      "substyle": "Japanese Gin",
+      "abv": 43.0,
+      "size_ml": 750,
+      "community_rating": 4.7,
+      "rating_source": "Total Wine customer rating 4.7/5 (102 reviews)",
+      "avg_price_usd": 32.99,
+      "price_low_usd": 23.95,
+      "price_high_usd": 44.54,
+      "price_source": "12x75 US online shops: median of 21 shops (low $23.95, high $44.99), 2026-12-23",
+      "tasting_notes": [
+        "sakura",
+        "yuzu",
+        "green tea",
+        "juniper"
+      ],
+      "region": "Japan",
+      "aliases": [
+        "roku"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "roku-japanese-craft-gin"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "monkey-47",
+      "name": "Monkey 47 Schwarzwald Dry Gin",
+      "brand": "Monkey 47",
+      "category": "Gin",
+      "substyle": "Dry Gin",
+      "abv": 47.0,
+      "size_ml": 500,
+      "community_rating": 4.7,
+      "rating_source": "Total Wine customer rating 4.7/5 (235 reviews)",
+      "avg_price_usd": 66.0,
+      "price_low_usd": 64.99,
+      "price_high_usd": 69.99,
+      "price_source": "12x75 US online shops: median of 4 shops (low $64.99, high $69.99), 2026-12-23",
+      "tasting_notes": [
+        "lingonberry",
+        "juniper",
+        "herbal",
+        "citrus"
+      ],
+      "region": "Germany",
+      "aliases": [
+        "monkey 47"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "monkey-47-schwarzwald-dry-gin"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "empress-1908",
+      "name": "Empress 1908 Indigo Gin",
+      "brand": "Empress 1908",
+      "category": "Gin",
+      "substyle": "Contemporary Gin",
+      "abv": 42.5,
+      "size_ml": 750,
+      "community_rating": 4.5,
+      "rating_source": "Editorial estimate (no public community score retrieved)",
+      "avg_price_usd": 39.99,
+      "price_low_usd": 25.99,
+      "price_high_usd": 49.98,
+      "price_source": "12x75 US online shops: median of 29 shops (low $25.99, high $49.98), 2026-12-23",
+      "tasting_notes": [
+        "butterfly pea",
+        "citrus",
+        "juniper",
+        "floral"
+      ],
+      "region": "British Columbia, Canada",
+      "aliases": [
+        "empress"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "empress-1908-indigo-gin"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "titos",
+      "name": "Tito's Handmade Vodka",
+      "brand": "Tito's",
+      "category": "Vodka & Aperitifs",
+      "substyle": "Vodka",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.8,
+      "rating_source": "Total Wine customer rating 4.8/5 (3,328 reviews)",
+      "avg_price_usd": 22.99,
+      "price_low_usd": 16.95,
+      "price_high_usd": 29.37,
+      "price_source": "12x75 US online shops: median of 21 shops (low $16.95, high $29.37), 2026-12-23",
+      "tasting_notes": [
+        "clean",
+        "corn sweetness",
+        "smooth",
+        "neutral"
+      ],
+      "region": "Texas, USA",
+      "aliases": [
+        "titos"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "titos"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "grey-goose",
+      "name": "Grey Goose Vodka",
+      "brand": "Grey Goose",
+      "category": "Vodka & Aperitifs",
+      "substyle": "Vodka",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.8,
+      "rating_source": "Total Wine customer rating 4.8/5 (1,036 reviews)",
+      "avg_price_usd": 28.49,
+      "price_low_usd": 19.99,
+      "price_high_usd": 38.46,
+      "price_source": "12x75 US online shops: median of 22 shops (low $19.99, high $45.05), 2026-12-23",
+      "tasting_notes": [
+        "clean",
+        "almond",
+        "smooth",
+        "citrus"
+      ],
+      "region": "France",
+      "aliases": [
+        "grey goose"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "grey-goose"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "ketel-one",
+      "name": "Ketel One Vodka",
+      "brand": "Ketel One",
+      "category": "Vodka & Aperitifs",
+      "substyle": "Vodka",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.8,
+      "rating_source": "Total Wine customer rating 4.8/5 (938 reviews)",
+      "avg_price_usd": 24.99,
+      "price_low_usd": 16.99,
+      "price_high_usd": 33.74,
+      "price_source": "12x75 US online shops: median of 16 shops (low $16.99, high $34.18), 2026-12-23",
+      "tasting_notes": [
+        "clean",
+        "citrus",
+        "crisp",
+        "smooth"
+      ],
+      "region": "Netherlands",
+      "aliases": [
+        "ketel one"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "ketel-one"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "belvedere",
+      "name": "Belvedere Vodka",
+      "brand": "Belvedere",
+      "category": "Vodka & Aperitifs",
+      "substyle": "Rye Vodka",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.8,
+      "rating_source": "Total Wine customer rating 4.8/5 (295 reviews)",
+      "avg_price_usd": 32.99,
+      "price_low_usd": 26.99,
+      "price_high_usd": 41.99,
+      "price_source": "12x75 US online shops: median of 12 shops (low $26.99, high $41.99), 2026-12-23",
+      "tasting_notes": [
+        "creamy",
+        "vanilla",
+        "white pepper",
+        "clean"
+      ],
+      "region": "Poland",
+      "aliases": [
+        "belvedere"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "belvedere"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "chopin-potato",
+      "name": "Chopin Potato Vodka",
+      "brand": "Chopin",
+      "category": "Vodka & Aperitifs",
+      "substyle": "Potato Vodka",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.9,
+      "rating_source": "Total Wine customer rating 4.9/5 (280 reviews)",
+      "avg_price_usd": 31.99,
+      "price_low_usd": 23.99,
+      "price_high_usd": 39.99,
+      "price_source": "12x75 US online shops: median of 17 shops (low $23.99, high $39.99), 2026-12-23",
+      "tasting_notes": [
+        "creamy",
+        "earthy",
+        "smooth",
+        "clean"
+      ],
+      "region": "Poland",
+      "aliases": [
+        "chopin"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "chopin-potato"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "absolut",
+      "name": "Absolut Vodka",
+      "brand": "Absolut",
+      "category": "Vodka & Aperitifs",
+      "substyle": "Vodka",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.7,
+      "rating_source": "Total Wine customer rating 4.7/5 (553 reviews)",
+      "avg_price_usd": 22.99,
+      "price_low_usd": 15.99,
+      "price_high_usd": 26.99,
+      "price_source": "12x75 US online shops: median of 9 shops (low $15.99, high $26.99), 2026-12-23",
+      "tasting_notes": [
+        "clean",
+        "grain",
+        "neutral",
+        "light"
+      ],
+      "region": "Sweden",
+      "aliases": [
+        "absolut"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "absolut-original"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "campari",
+      "name": "Campari",
+      "brand": "Campari",
+      "category": "Vodka & Aperitifs",
+      "substyle": "Bitter Aperitif",
+      "abv": 24.0,
+      "size_ml": 750,
+      "community_rating": 4.8,
+      "rating_source": "Total Wine customer rating 4.8/5 (426 reviews)",
+      "avg_price_usd": 32.0,
+      "price_low_usd": 24.95,
+      "price_high_usd": 39.99,
+      "price_source": "12x75 US online shops: median of 19 shops (low $24.95, high $39.99), 2026-12-23",
+      "tasting_notes": [
+        "bitter orange",
+        "herbal",
+        "rhubarb",
+        "spice"
+      ],
+      "region": "Italy",
+      "aliases": [
+        "campari"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "campari"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "aperol",
+      "name": "Aperol",
+      "brand": "Aperol",
+      "category": "Vodka & Aperitifs",
+      "substyle": "Aperitif",
+      "abv": 11.0,
+      "size_ml": 750,
+      "community_rating": 4.8,
+      "rating_source": "Total Wine customer rating 4.8/5 (1,046 reviews)",
+      "avg_price_usd": 29.99,
+      "price_low_usd": 21.95,
+      "price_high_usd": 40.49,
+      "price_source": "12x75 US online shops: median of 29 shops (low $21.95, high $41.85), 2026-12-23",
+      "tasting_notes": [
+        "orange",
+        "rhubarb",
+        "bittersweet",
+        "herbal"
+      ],
+      "region": "Italy",
+      "aliases": [
+        "aperol"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "aperol"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "cointreau",
+      "name": "Cointreau",
+      "brand": "Cointreau",
+      "category": "Vodka & Aperitifs",
+      "substyle": "Orange Liqueur",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.8,
+      "rating_source": "Total Wine customer rating 4.8/5 (960 reviews)",
+      "avg_price_usd": 39.99,
+      "price_low_usd": 29.95,
+      "price_high_usd": 46.46,
+      "price_source": "12x75 US online shops: median of 11 shops (low $29.95, high $46.46), 2026-12-23",
+      "tasting_notes": [
+        "orange peel",
+        "sweet orange",
+        "clean",
+        "citrus"
+      ],
+      "region": "France",
+      "aliases": [
+        "cointreau"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "cointreau"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "grand-marnier",
+      "name": "Grand Marnier Cordon Rouge",
+      "brand": "Grand Marnier",
+      "category": "Vodka & Aperitifs",
+      "substyle": "Orange Liqueur",
+      "abv": 40.0,
+      "size_ml": 750,
+      "community_rating": 4.9,
+      "rating_source": "Total Wine customer rating 4.9/5 (1,305 reviews)",
+      "avg_price_usd": 44.5,
+      "price_low_usd": 35.99,
+      "price_high_usd": 49.99,
+      "price_source": "12x75 US online shops: median of 20 shops (low $35.99, high $49.99), 2026-12-23",
+      "tasting_notes": [
+        "orange",
+        "cognac",
+        "oak",
+        "vanilla"
+      ],
+      "region": "France",
+      "aliases": [
+        "grand marnier"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "grand-marnier-cordon-rouge"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    },
+    {
+      "id": "baileys",
+      "name": "Baileys Original Irish Cream",
+      "brand": "Baileys",
+      "category": "Vodka & Aperitifs",
+      "substyle": "Cream Liqueur",
+      "abv": 17.0,
+      "size_ml": 750,
+      "community_rating": 4.8,
+      "rating_source": "Total Wine customer rating 4.8/5 (1,102 reviews)",
+      "avg_price_usd": 30.5,
+      "price_low_usd": 22.99,
+      "price_high_usd": 41.18,
+      "price_source": "12x75 US online shops: median of 20 shops (low $22.99, high $43.99), 2026-12-23",
+      "tasting_notes": [
+        "cream",
+        "chocolate",
+        "vanilla",
+        "coffee"
+      ],
+      "region": "Ireland",
+      "aliases": [
+        "baileys"
+      ],
+      "refresh_source": {
+        "type": "12x75",
+        "slug": "baileys-original"
+      },
+      "updated_at": "2026-12-23T18:17:32-05:00"
+    }
+  ]
+}
