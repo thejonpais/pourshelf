@@ -1,6 +1,6 @@
 {
   "app": "PourShelf",
-  "generated_at": "2026-12-23T18:17:32-05:00",
+  "generated_at": "2026-12-24T09:01:52-05:00",
   "bottle_count": 95,
   "refresh_cadence": "weekly",
   "currency": "USD",
@@ -28,7 +28,7 @@
       "avg_price_usd": 26.99,
       "price_low_usd": 19.95,
       "price_high_usd": 36.44,
-      "price_source": "12x75 US online shops: median of 21 shops (low $19.95, high $43.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 21 shops (low $19.95, high $43.99), 2026-12-24",
       "tasting_notes": [
         "caramel",
         "vanilla",
@@ -43,7 +43,7 @@
         "type": "12x75",
         "slug": "buffalo-trace"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "eagle-rare-10",
@@ -58,7 +58,7 @@
       "avg_price_usd": 59.99,
       "price_low_usd": 43.95,
       "price_high_usd": 80.99,
-      "price_source": "12x75 US online shops: median of 19 shops (low $43.95, high $119.94), 2026-12-23; allocated bottle, online prices can run above typical shelf price",
+      "price_source": "12x75 US online shops: median of 19 shops (low $43.95, high $119.94), 2026-12-24; allocated bottle, online prices can run above typical shelf price",
       "tasting_notes": [
         "toffee",
         "orange peel",
@@ -73,7 +73,7 @@
         "type": "12x75",
         "slug": "eagle-rare-10"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "blantons-original",
@@ -88,7 +88,7 @@
       "avg_price_usd": 99.99,
       "price_low_usd": 71.99,
       "price_high_usd": 134.99,
-      "price_source": "12x75 US online shops: median of 23 shops (low $71.99, high $199.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 22 shops (low $71.99, high $199.99), 2026-12-24; allocated bottle, online prices can run above typical shelf price",
       "tasting_notes": [
         "caramel",
         "citrus",
@@ -104,7 +104,7 @@
         "type": "12x75",
         "slug": "blantons-single-barrel"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "weller-special-reserve",
@@ -119,7 +119,7 @@
       "avg_price_usd": 55.49,
       "price_low_usd": 39.99,
       "price_high_usd": 74.91,
-      "price_source": "12x75 US online shops: median of 12 shops (low $39.99, high $99.97), 2026-12-23; allocated bottle, online prices can run above typical shelf price",
+      "price_source": "12x75 US online shops: median of 12 shops (low $39.99, high $99.97), 2026-12-24; allocated bottle, online prices can run above typical shelf price",
       "tasting_notes": [
         "caramel",
         "vanilla",
@@ -135,7 +135,7 @@
         "type": "12x75",
         "slug": "weller-special-reserve"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "woodford-reserve",
@@ -150,7 +150,7 @@
       "avg_price_usd": 34.99,
       "price_low_usd": 25.99,
       "price_high_usd": 47.24,
-      "price_source": "12x75 US online shops: median of 24 shops (low $25.99, high $49.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 24 shops (low $25.99, high $49.99), 2026-12-24",
       "tasting_notes": [
         "dried fruit",
         "vanilla",
@@ -166,7 +166,7 @@
         "type": "12x75",
         "slug": "woodford-reserve"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "woodford-double-oaked",
@@ -181,7 +181,7 @@
       "avg_price_usd": 54.99,
       "price_low_usd": 43.99,
       "price_high_usd": 64.99,
-      "price_source": "12x75 US online shops: median of 13 shops (low $43.99, high $64.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 13 shops (low $43.99, high $64.99), 2026-12-24",
       "tasting_notes": [
         "toasted oak",
         "maple",
@@ -196,7 +196,7 @@
         "type": "12x75",
         "slug": "woodford-reserve-double-oaked"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "makers-mark",
@@ -211,7 +211,7 @@
       "avg_price_usd": 30.0,
       "price_low_usd": 25.5,
       "price_high_usd": 36.0,
-      "price_source": "Bourbon Benchmark market value $30 (MSRP $34), 2026-12-23",
+      "price_source": "Bourbon Benchmark market value $30.0 (MSRP $34.0), 2026-12-24",
       "tasting_notes": [
         "caramel",
         "vanilla",
@@ -227,7 +227,7 @@
         "type": "bourbonbenchmark",
         "bb_name": "Maker's Mark"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "knob-creek-9",
@@ -242,7 +242,7 @@
       "avg_price_usd": 24.0,
       "price_low_usd": 20.4,
       "price_high_usd": 40.0,
-      "price_source": "Bourbon Benchmark market value $24 (MSRP $40), 2026-12-23",
+      "price_source": "Bourbon Benchmark market value $24.0 (MSRP $40.0), 2026-12-24",
       "tasting_notes": [
         "oak",
         "peanut",
@@ -258,7 +258,7 @@
         "type": "bourbonbenchmark",
         "bb_name": "Knob Creek 9 Year"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "knob-creek-single-barrel-reserve",
@@ -273,7 +273,7 @@
       "avg_price_usd": 48.0,
       "price_low_usd": 40.8,
       "price_high_usd": 57.6,
-      "price_source": "Bourbon Benchmark market value $48 (MSRP $50), 2026-12-23",
+      "price_source": "Bourbon Benchmark market value $48.0 (MSRP $50.0), 2026-12-24",
       "tasting_notes": [
         "oak",
         "caramel",
@@ -288,7 +288,7 @@
         "type": "bourbonbenchmark",
         "bb_name": "Knob Creek Single Barrel Reserve"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "elijah-craig-small-batch",
@@ -303,7 +303,7 @@
       "avg_price_usd": 26.0,
       "price_low_usd": 22.1,
       "price_high_usd": 35.0,
-      "price_source": "Bourbon Benchmark market value $26 (MSRP $35), 2026-12-23",
+      "price_source": "Bourbon Benchmark market value $26.0 (MSRP $35.0), 2026-12-24",
       "tasting_notes": [
         "caramel",
         "vanilla",
@@ -318,7 +318,7 @@
         "type": "bourbonbenchmark",
         "bb_name": "Elijah Craig Small Batch"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "russells-reserve-10",
@@ -333,7 +333,7 @@
       "avg_price_usd": 40.0,
       "price_low_usd": 34.0,
       "price_high_usd": 48.0,
-      "price_source": "Bourbon Benchmark market value $40 (MSRP $45), 2026-12-23",
+      "price_source": "Bourbon Benchmark market value $40.0 (MSRP $45.0), 2026-12-24",
       "tasting_notes": [
         "vanilla",
         "caramel",
@@ -348,7 +348,7 @@
         "type": "bourbonbenchmark",
         "bb_name": "Russell's Reserve 10 Year"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "wild-turkey-101",
@@ -363,7 +363,7 @@
       "avg_price_usd": 23.0,
       "price_low_usd": 19.55,
       "price_high_usd": 28.0,
-      "price_source": "Bourbon Benchmark market value $23 (MSRP $28), 2026-12-23",
+      "price_source": "Bourbon Benchmark market value $23.0 (MSRP $28.0), 2026-12-24",
       "tasting_notes": [
         "caramel",
         "vanilla",
@@ -379,7 +379,7 @@
         "type": "bourbonbenchmark",
         "bb_name": "Wild Turkey 101"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "wild-turkey-rare-breed",
@@ -394,7 +394,7 @@
       "avg_price_usd": 46.0,
       "price_low_usd": 39.1,
       "price_high_usd": 55.2,
-      "price_source": "Bourbon Benchmark market value $46 (MSRP $55), 2026-12-23",
+      "price_source": "Bourbon Benchmark market value $46.0 (MSRP $55.0), 2026-12-24",
       "tasting_notes": [
         "caramel",
         "pepper",
@@ -409,7 +409,7 @@
         "type": "bourbonbenchmark",
         "bb_name": "Wild Turkey Rare Breed"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "four-roses-small-batch",
@@ -424,7 +424,7 @@
       "avg_price_usd": 29.0,
       "price_low_usd": 24.65,
       "price_high_usd": 37.0,
-      "price_source": "Bourbon Benchmark market value $29 (MSRP $37), 2026-12-23",
+      "price_source": "Bourbon Benchmark market value $29.0 (MSRP $37.0), 2026-12-24",
       "tasting_notes": [
         "floral",
         "honey",
@@ -439,7 +439,7 @@
         "type": "bourbonbenchmark",
         "bb_name": "Four Roses Small Batch"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "four-roses-single-barrel",
@@ -454,7 +454,7 @@
       "avg_price_usd": 54.0,
       "price_low_usd": 45.9,
       "price_high_usd": 64.8,
-      "price_source": "Bourbon Benchmark market value $54 (MSRP $48), 2026-12-23",
+      "price_source": "Bourbon Benchmark market value $54.0 (MSRP $48.0), 2026-12-24",
       "tasting_notes": [
         "ripe fruit",
         "spice",
@@ -469,7 +469,7 @@
         "type": "bourbonbenchmark",
         "bb_name": "Four Roses Single Barrel"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "old-forester-1920",
@@ -484,7 +484,7 @@
       "avg_price_usd": 55.0,
       "price_low_usd": 46.75,
       "price_high_usd": 66.0,
-      "price_source": "Bourbon Benchmark market value $55 (MSRP $60), 2026-12-23",
+      "price_source": "Bourbon Benchmark market value $55.0 (MSRP $60.0), 2026-12-24",
       "tasting_notes": [
         "dark chocolate",
         "dried fruit",
@@ -500,7 +500,7 @@
         "type": "bourbonbenchmark",
         "bb_name": "Old Forester 1920"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "bulleit-bourbon",
@@ -515,7 +515,7 @@
       "avg_price_usd": 29.99,
       "price_low_usd": 25.99,
       "price_high_usd": 33.99,
-      "price_source": "12x75 US online shops: median of 5 shops (low $25.99, high $33.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 5 shops (low $25.99, high $33.99), 2026-12-24",
       "tasting_notes": [
         "vanilla",
         "oak",
@@ -530,7 +530,7 @@
         "type": "12x75",
         "slug": "bulleit-bourbon"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "bulleit-rye",
@@ -545,7 +545,7 @@
       "avg_price_usd": 29.99,
       "price_low_usd": 25.99,
       "price_high_usd": 33.99,
-      "price_source": "12x75 US online shops: median of 17 shops (low $25.99, high $33.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 17 shops (low $25.99, high $33.99), 2026-12-24",
       "tasting_notes": [
         "rye spice",
         "pepper",
@@ -560,7 +560,7 @@
         "type": "12x75",
         "slug": "bulleit-rye"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "bulleit-10",
@@ -575,7 +575,7 @@
       "avg_price_usd": 44.99,
       "price_low_usd": 32.99,
       "price_high_usd": 59.0,
-      "price_source": "12x75 US online shops: median of 21 shops (low $32.99, high $59.00), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 21 shops (low $32.99, high $59.00), 2026-12-24",
       "tasting_notes": [
         "oak",
         "toffee",
@@ -590,7 +590,7 @@
         "type": "12x75",
         "slug": "bulleit-10-year-bourbon"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "rittenhouse-bib",
@@ -605,7 +605,7 @@
       "avg_price_usd": 27.99,
       "price_low_usd": 21.99,
       "price_high_usd": 32.99,
-      "price_source": "12x75 US online shops: median of 25 shops (low $21.99, high $32.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 25 shops (low $21.99, high $32.99), 2026-12-24",
       "tasting_notes": [
         "rye spice",
         "caramel",
@@ -620,7 +620,7 @@
         "type": "12x75",
         "slug": "rittenhouse-rye-bib"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "angels-envy",
@@ -635,7 +635,7 @@
       "avg_price_usd": 42.99,
       "price_low_usd": 34.99,
       "price_high_usd": 56.99,
-      "price_source": "12x75 US online shops: median of 16 shops (low $34.99, high $56.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 16 shops (low $34.99, high $56.99), 2026-12-24",
       "tasting_notes": [
         "port wine",
         "dried fruit",
@@ -650,7 +650,7 @@
         "type": "12x75",
         "slug": "angels-envy-bourbon-finished-in-port-wine-barrels"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "basil-hayden",
@@ -665,7 +665,7 @@
       "avg_price_usd": 49.99,
       "price_low_usd": 34.99,
       "price_high_usd": 59.99,
-      "price_source": "12x75 US online shops: median of 7 shops (low $34.99, high $59.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 7 shops (low $34.99, high $59.99), 2026-12-24",
       "tasting_notes": [
         "pepper",
         "honey",
@@ -680,7 +680,7 @@
         "type": "12x75",
         "slug": "basil-hayden"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "larceny-small-batch",
@@ -695,7 +695,7 @@
       "avg_price_usd": 27.97,
       "price_low_usd": 18.99,
       "price_high_usd": 30.99,
-      "price_source": "12x75 US online shops: median of 18 shops (low $18.99, high $30.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 18 shops (low $18.99, high $30.99), 2026-12-24",
       "tasting_notes": [
         "caramel",
         "honey",
@@ -710,7 +710,7 @@
         "type": "12x75",
         "slug": "larceny-small-batch"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "evan-williams-bib",
@@ -725,7 +725,7 @@
       "avg_price_usd": 20.49,
       "price_low_usd": 18.99,
       "price_high_usd": 24.99,
-      "price_source": "12x75 US online shops: median of 16 shops (low $18.99, high $24.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 16 shops (low $18.99, high $24.99), 2026-12-24",
       "tasting_notes": [
         "caramel",
         "vanilla",
@@ -741,7 +741,7 @@
         "type": "12x75",
         "slug": "evan-williams-bottled-in-bond-white-label"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "michters-us1-bourbon",
@@ -754,9 +754,9 @@
       "community_rating": 4.2,
       "rating_source": "Whiskybase community 84.46/100 (15 ratings)",
       "avg_price_usd": 44.99,
-      "price_low_usd": 36.99,
+      "price_low_usd": 34.99,
       "price_high_usd": 55.0,
-      "price_source": "12x75 US online shops: median of 23 shops (low $36.99, high $55.00), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 23 shops (low $34.99, high $55.00), 2026-12-24",
       "tasting_notes": [
         "caramel",
         "toffee",
@@ -771,7 +771,7 @@
         "type": "12x75",
         "slug": "michters-us1-bourbon"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "henry-mckenna-10-bib",
@@ -786,7 +786,7 @@
       "avg_price_usd": 69.99,
       "price_low_usd": 57.99,
       "price_high_usd": 94.49,
-      "price_source": "12x75 US online shops: median of 21 shops (low $57.99, high $149.97), 2026-12-23; allocated bottle, online prices can run above typical shelf price",
+      "price_source": "12x75 US online shops: median of 21 shops (low $57.99, high $149.97), 2026-12-24; allocated bottle, online prices can run above typical shelf price",
       "tasting_notes": [
         "vanilla",
         "caramel",
@@ -801,7 +801,7 @@
         "type": "12x75",
         "slug": "henry-mckenna-single-barrel-10-year-bottled-in-bond"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "1792-small-batch",
@@ -816,7 +816,7 @@
       "avg_price_usd": 32.0,
       "price_low_usd": 27.2,
       "price_high_usd": 38.4,
-      "price_source": "Bourbon Benchmark market value $32 (MSRP $30), 2026-12-23",
+      "price_source": "Bourbon Benchmark market value $32.0 (MSRP $30.0), 2026-12-24",
       "tasting_notes": [
         "vanilla",
         "caramel",
@@ -832,7 +832,7 @@
         "type": "bourbonbenchmark",
         "bb_name": "1792 Small Batch"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "jack-daniels-old-no7",
@@ -847,7 +847,7 @@
       "avg_price_usd": 28.0,
       "price_low_usd": 23.8,
       "price_high_usd": 33.6,
-      "price_source": "Bourbon Benchmark market value $28 (MSRP $29), 2026-12-23",
+      "price_source": "Bourbon Benchmark market value $28.0 (MSRP $29.0), 2026-12-24",
       "tasting_notes": [
         "banana",
         "caramel",
@@ -863,7 +863,7 @@
         "type": "bourbonbenchmark",
         "bb_name": "Jack Daniel's Old No. 7"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "jim-beam-white",
@@ -878,7 +878,7 @@
       "avg_price_usd": 17.49,
       "price_low_usd": 14.99,
       "price_high_usd": 18.99,
-      "price_source": "12x75 US online shops: median of 8 shops (low $14.99, high $18.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 8 shops (low $14.99, high $18.99), 2026-12-24",
       "tasting_notes": [
         "vanilla",
         "corn",
@@ -893,7 +893,7 @@
         "type": "12x75",
         "slug": "jim-beam-original"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "glenfiddich-12",
@@ -908,7 +908,7 @@
       "avg_price_usd": 49.99,
       "price_low_usd": 30.99,
       "price_high_usd": 65.0,
-      "price_source": "12x75 US online shops: median of 21 shops (low $30.99, high $65.00), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 21 shops (low $30.99, high $65.00), 2026-12-24",
       "tasting_notes": [
         "pear",
         "vanilla",
@@ -923,7 +923,7 @@
         "type": "12x75",
         "slug": "glenfiddich-12"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "glenlivet-12",
@@ -938,7 +938,7 @@
       "avg_price_usd": 49.99,
       "price_low_usd": 36.99,
       "price_high_usd": 59.99,
-      "price_source": "12x75 US online shops: median of 17 shops (low $36.99, high $59.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 17 shops (low $36.99, high $59.99), 2026-12-24",
       "tasting_notes": [
         "apple",
         "vanilla",
@@ -953,7 +953,7 @@
         "type": "12x75",
         "slug": "glenlivet-12"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "macallan-12-double-cask",
@@ -968,7 +968,7 @@
       "avg_price_usd": 87.99,
       "price_low_usd": 69.99,
       "price_high_usd": 94.99,
-      "price_source": "12x75 US online shops: median of 13 shops (low $69.99, high $94.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 13 shops (low $69.99, high $94.99), 2026-12-24",
       "tasting_notes": [
         "toffee",
         "citrus",
@@ -983,7 +983,7 @@
         "type": "12x75",
         "slug": "macallan-12-double-cask"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "macallan-12-sherry-oak",
@@ -998,7 +998,7 @@
       "avg_price_usd": 95.98,
       "price_low_usd": 86.95,
       "price_high_usd": 119.99,
-      "price_source": "12x75 US online shops: median of 10 shops (low $86.95, high $119.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 10 shops (low $86.95, high $119.99), 2026-12-24",
       "tasting_notes": [
         "sherry",
         "dried fruit",
@@ -1013,7 +1013,7 @@
         "type": "12x75",
         "slug": "the-macallan-sherry-oak-12-year-old"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "lagavulin-16",
@@ -1028,7 +1028,7 @@
       "avg_price_usd": 109.99,
       "price_low_usd": 76.94,
       "price_high_usd": 129.99,
-      "price_source": "12x75 US online shops: median of 26 shops (low $76.94, high $129.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 26 shops (low $76.94, high $129.99), 2026-12-24",
       "tasting_notes": [
         "peat smoke",
         "iodine",
@@ -1043,7 +1043,7 @@
         "type": "12x75",
         "slug": "lagavulin-16"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "laphroaig-10",
@@ -1058,7 +1058,7 @@
       "avg_price_usd": 60.0,
       "price_low_usd": 48.05,
       "price_high_usd": 81.0,
-      "price_source": "12x75 US online shops: median of 16 shops (low $48.05, high $84.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 16 shops (low $48.05, high $84.99), 2026-12-24",
       "tasting_notes": [
         "peat smoke",
         "iodine",
@@ -1073,7 +1073,7 @@
         "type": "12x75",
         "slug": "laphroaig-10"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "ardbeg-10",
@@ -1088,7 +1088,7 @@
       "avg_price_usd": 69.99,
       "price_low_usd": 54.93,
       "price_high_usd": 94.49,
-      "price_source": "12x75 US online shops: median of 23 shops (low $54.93, high $96.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 23 shops (low $54.93, high $96.99), 2026-12-24",
       "tasting_notes": [
         "peat smoke",
         "citrus",
@@ -1103,7 +1103,7 @@
         "type": "12x75",
         "slug": "ardbeg-10"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "johnnie-walker-black",
@@ -1118,7 +1118,7 @@
       "avg_price_usd": 34.99,
       "price_low_usd": 22.99,
       "price_high_usd": 47.24,
-      "price_source": "12x75 US online shops: median of 10 shops (low $22.99, high $49.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 10 shops (low $22.99, high $49.99), 2026-12-24",
       "tasting_notes": [
         "smoke",
         "dried fruit",
@@ -1134,7 +1134,7 @@
         "type": "12x75",
         "slug": "johnnie-walker-black-12"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "johnnie-walker-blue",
@@ -1149,7 +1149,7 @@
       "avg_price_usd": 200.99,
       "price_low_usd": 169.97,
       "price_high_usd": 271.34,
-      "price_source": "12x75 US online shops: median of 23 shops (low $169.97, high $279.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 23 shops (low $169.97, high $279.99), 2026-12-24",
       "tasting_notes": [
         "honey",
         "hazelnut",
@@ -1164,7 +1164,7 @@
         "type": "12x75",
         "slug": "johnnie-walker-blue"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "balvenie-doublewood-12",
@@ -1179,7 +1179,7 @@
       "avg_price_usd": 79.99,
       "price_low_usd": 69.99,
       "price_high_usd": 94.99,
-      "price_source": "12x75 US online shops: median of 12 shops (low $69.99, high $94.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 12 shops (low $69.99, high $94.99), 2026-12-24",
       "tasting_notes": [
         "honey",
         "sherry",
@@ -1195,7 +1195,7 @@
         "type": "12x75",
         "slug": "the-balvenie-doublewood-12-year"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "monkey-shoulder",
@@ -1210,7 +1210,7 @@
       "avg_price_usd": 34.99,
       "price_low_usd": 22.99,
       "price_high_usd": 45.0,
-      "price_source": "12x75 US online shops: median of 23 shops (low $22.99, high $45.00), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 23 shops (low $22.99, high $45.00), 2026-12-24",
       "tasting_notes": [
         "vanilla",
         "orange",
@@ -1225,7 +1225,7 @@
         "type": "12x75",
         "slug": "monkey-shoulder-blended-malt-scotch-whiskey"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "oban-14",
@@ -1237,10 +1237,10 @@
       "size_ml": 750,
       "community_rating": 4.1,
       "rating_source": "Whiskybase community 82.0/100 (2920 ratings)",
-      "avg_price_usd": 99.99,
+      "avg_price_usd": 99.97,
       "price_low_usd": 74.99,
       "price_high_usd": 122.63,
-      "price_source": "12x75 US online shops: median of 25 shops (low $74.99, high $122.63), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 24 shops (low $74.99, high $122.63), 2026-12-24",
       "tasting_notes": [
         "sea salt",
         "orange",
@@ -1255,7 +1255,7 @@
         "type": "12x75",
         "slug": "oban-14-year"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "talisker-10",
@@ -1270,7 +1270,7 @@
       "avg_price_usd": 69.99,
       "price_low_usd": 56.1,
       "price_high_usd": 93.0,
-      "price_source": "12x75 US online shops: median of 26 shops (low $56.10, high $93.00), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 26 shops (low $56.10, high $93.00), 2026-12-24",
       "tasting_notes": [
         "pepper",
         "sea salt",
@@ -1285,7 +1285,7 @@
         "type": "12x75",
         "slug": "talisker-10"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "highland-park-12",
@@ -1300,7 +1300,7 @@
       "avg_price_usd": 64.99,
       "price_low_usd": 45.99,
       "price_high_usd": 74.99,
-      "price_source": "12x75 US online shops: median of 22 shops (low $45.99, high $74.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 22 shops (low $45.99, high $74.99), 2026-12-24",
       "tasting_notes": [
         "heather honey",
         "light smoke",
@@ -1315,7 +1315,7 @@
         "type": "12x75",
         "slug": "highland-park-12-year"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "jameson-original",
@@ -1330,7 +1330,7 @@
       "avg_price_usd": 28.99,
       "price_low_usd": 16.99,
       "price_high_usd": 39.14,
-      "price_source": "12x75 US online shops: median of 24 shops (low $16.99, high $44.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 24 shops (low $16.99, high $44.99), 2026-12-24",
       "tasting_notes": [
         "vanilla",
         "light spice",
@@ -1345,7 +1345,7 @@
         "type": "12x75",
         "slug": "jameson-original"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "redbreast-12",
@@ -1360,7 +1360,7 @@
       "avg_price_usd": 71.98,
       "price_low_usd": 49.99,
       "price_high_usd": 97.17,
-      "price_source": "12x75 US online shops: median of 26 shops (low $49.99, high $100.00), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 26 shops (low $49.99, high $100.00), 2026-12-24",
       "tasting_notes": [
         "dried fruit",
         "spice",
@@ -1375,7 +1375,7 @@
         "type": "12x75",
         "slug": "redbreast-12"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "green-spot",
@@ -1390,7 +1390,7 @@
       "avg_price_usd": 59.99,
       "price_low_usd": 47.99,
       "price_high_usd": 72.0,
-      "price_source": "12x75 US online shops: median of 18 shops (low $47.99, high $72.00), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 18 shops (low $47.99, high $72.00), 2026-12-24",
       "tasting_notes": [
         "green apple",
         "barley",
@@ -1405,7 +1405,7 @@
         "type": "12x75",
         "slug": "green-spot"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "hibiki-harmony",
@@ -1420,7 +1420,7 @@
       "avg_price_usd": 99.96,
       "price_low_usd": 74.99,
       "price_high_usd": 129.99,
-      "price_source": "12x75 US online shops: median of 30 shops (low $74.99, high $129.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 30 shops (low $74.99, high $129.99), 2026-12-24",
       "tasting_notes": [
         "honey",
         "orange peel",
@@ -1436,7 +1436,7 @@
         "type": "12x75",
         "slug": "hibiki-japanese-harmony"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "yamazaki-distillers-reserve",
@@ -1451,7 +1451,7 @@
       "avg_price_usd": 99.99,
       "price_low_usd": 74.99,
       "price_high_usd": 129.99,
-      "price_source": "12x75 US online shops: median of 16 shops (low $74.99, high $129.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 16 shops (low $74.99, high $129.99), 2026-12-24",
       "tasting_notes": [
         "strawberry",
         "red berries",
@@ -1466,7 +1466,7 @@
         "type": "12x75",
         "slug": "yamazaki-distillers-reserve"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "suntory-toki",
@@ -1481,7 +1481,7 @@
       "avg_price_usd": 39.98,
       "price_low_usd": 26.95,
       "price_high_usd": 45.0,
-      "price_source": "12x75 US online shops: median of 26 shops (low $26.95, high $45.00), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 26 shops (low $26.95, high $45.00), 2026-12-24",
       "tasting_notes": [
         "green apple",
         "honey",
@@ -1497,7 +1497,7 @@
         "type": "12x75",
         "slug": "suntory-toki"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "nikka-from-the-barrel",
@@ -1512,7 +1512,7 @@
       "avg_price_usd": 74.99,
       "price_low_usd": 52.99,
       "price_high_usd": 101.24,
-      "price_source": "12x75 US online shops: median of 16 shops (low $52.99, high $124.95), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 16 shops (low $52.99, high $124.95), 2026-12-24",
       "tasting_notes": [
         "caramel",
         "spice",
@@ -1528,7 +1528,7 @@
         "type": "12x75",
         "slug": "nikka-from-the-barrel"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "espolon-blanco",
@@ -1543,7 +1543,7 @@
       "avg_price_usd": 32.49,
       "price_low_usd": 23.99,
       "price_high_usd": 43.86,
-      "price_source": "12x75 US online shops: median of 24 shops (low $23.99, high $43.94), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 24 shops (low $23.99, high $43.94), 2026-12-24",
       "tasting_notes": [
         "agave",
         "citrus",
@@ -1558,7 +1558,7 @@
         "type": "12x75",
         "slug": "espolon-blanco"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "espolon-reposado",
@@ -1573,7 +1573,7 @@
       "avg_price_usd": 33.99,
       "price_low_usd": 23.99,
       "price_high_usd": 45.89,
-      "price_source": "12x75 US online shops: median of 24 shops (low $23.99, high $46.04), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 24 shops (low $23.99, high $46.04), 2026-12-24",
       "tasting_notes": [
         "agave",
         "vanilla",
@@ -1588,7 +1588,7 @@
         "type": "12x75",
         "slug": "espolon-reposado"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "casamigos-blanco",
@@ -1603,7 +1603,7 @@
       "avg_price_usd": 48.99,
       "price_low_usd": 29.99,
       "price_high_usd": 66.14,
-      "price_source": "12x75 US online shops: median of 28 shops (low $29.99, high $68.27), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 28 shops (low $29.99, high $68.27), 2026-12-24",
       "tasting_notes": [
         "vanilla",
         "citrus",
@@ -1618,7 +1618,7 @@
         "type": "12x75",
         "slug": "casamigos-blanco"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "casamigos-reposado",
@@ -1633,7 +1633,7 @@
       "avg_price_usd": 51.99,
       "price_low_usd": 31.99,
       "price_high_usd": 61.99,
-      "price_source": "12x75 US online shops: median of 26 shops (low $31.99, high $61.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 26 shops (low $31.99, high $61.99), 2026-12-24",
       "tasting_notes": [
         "caramel",
         "cocoa",
@@ -1648,7 +1648,7 @@
         "type": "12x75",
         "slug": "casamigos-reposado"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "don-julio-blanco",
@@ -1663,7 +1663,7 @@
       "avg_price_usd": 50.07,
       "price_low_usd": 33.99,
       "price_high_usd": 59.99,
-      "price_source": "12x75 US online shops: median of 23 shops (low $33.99, high $59.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 23 shops (low $33.99, high $59.99), 2026-12-24",
       "tasting_notes": [
         "agave",
         "citrus",
@@ -1678,7 +1678,7 @@
         "type": "12x75",
         "slug": "don-julio-blanco"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "don-julio-reposado",
@@ -1693,7 +1693,7 @@
       "avg_price_usd": 58.49,
       "price_low_usd": 41.99,
       "price_high_usd": 64.99,
-      "price_source": "12x75 US online shops: median of 20 shops (low $41.99, high $64.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 20 shops (low $41.99, high $64.99), 2026-12-24",
       "tasting_notes": [
         "agave",
         "oak",
@@ -1708,7 +1708,7 @@
         "type": "12x75",
         "slug": "don-julio-reposado"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "don-julio-1942",
@@ -1723,7 +1723,7 @@
       "avg_price_usd": 159.99,
       "price_low_usd": 139.99,
       "price_high_usd": 214.99,
-      "price_source": "12x75 US online shops: median of 13 shops (low $139.99, high $214.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 13 shops (low $139.99, high $214.99), 2026-12-24",
       "tasting_notes": [
         "caramel",
         "oak",
@@ -1739,7 +1739,7 @@
         "type": "12x75",
         "slug": "don-julio-1942"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "clase-azul-reposado",
@@ -1754,7 +1754,7 @@
       "avg_price_usd": 169.99,
       "price_low_usd": 139.99,
       "price_high_usd": 199.99,
-      "price_source": "12x75 US online shops: median of 25 shops (low $139.99, high $199.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 24 shops (low $139.99, high $199.99), 2026-12-24",
       "tasting_notes": [
         "vanilla",
         "caramel",
@@ -1769,7 +1769,7 @@
         "type": "12x75",
         "slug": "clase-azul-reposado"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "fortaleza-blanco",
@@ -1784,7 +1784,7 @@
       "avg_price_usd": 125.0,
       "price_low_usd": 95.0,
       "price_high_usd": 168.75,
-      "price_source": "12x75 US online shops: median of 21 shops (low $95.00, high $199.99), 2026-12-23; allocated bottle, online prices can run above typical shelf price",
+      "price_source": "12x75 US online shops: median of 21 shops (low $95.00, high $199.99), 2026-12-24; allocated bottle, online prices can run above typical shelf price",
       "tasting_notes": [
         "cooked agave",
         "olive",
@@ -1800,7 +1800,7 @@
         "type": "12x75",
         "slug": "fortaleza-blanco"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "patron-silver",
@@ -1815,7 +1815,7 @@
       "avg_price_usd": 39.49,
       "price_low_usd": 31.99,
       "price_high_usd": 49.99,
-      "price_source": "12x75 US online shops: median of 8 shops (low $31.99, high $49.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 8 shops (low $31.99, high $49.99), 2026-12-24",
       "tasting_notes": [
         "agave",
         "citrus",
@@ -1830,7 +1830,7 @@
         "type": "12x75",
         "slug": "patron-silver"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "patron-reposado",
@@ -1842,10 +1842,10 @@
       "size_ml": 750,
       "community_rating": 3.7,
       "rating_source": "Agave Matchmaker community 74/100 (1,317 ratings)",
-      "avg_price_usd": 44.49,
+      "avg_price_usd": 44.99,
       "price_low_usd": 36.99,
       "price_high_usd": 54.99,
-      "price_source": "12x75 US online shops: median of 10 shops (low $36.99, high $54.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 9 shops (low $36.99, high $54.99), 2026-12-24",
       "tasting_notes": [
         "oak",
         "agave",
@@ -1860,7 +1860,7 @@
         "type": "12x75",
         "slug": "patron-reposado"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "tequila-ocho-plata",
@@ -1875,7 +1875,7 @@
       "avg_price_usd": 44.99,
       "price_low_usd": 34.99,
       "price_high_usd": 60.0,
-      "price_source": "12x75 US online shops: median of 22 shops (low $34.99, high $60.00), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 22 shops (low $34.99, high $60.00), 2026-12-24",
       "tasting_notes": [
         "agave",
         "minerals",
@@ -1891,7 +1891,7 @@
         "type": "12x75",
         "slug": "tequila-ocho-plata"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "herradura-reposado",
@@ -1906,7 +1906,7 @@
       "avg_price_usd": 46.99,
       "price_low_usd": 31.99,
       "price_high_usd": 54.59,
-      "price_source": "12x75 US online shops: median of 24 shops (low $31.99, high $54.59), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 24 shops (low $31.99, high $54.59), 2026-12-24",
       "tasting_notes": [
         "cooked agave",
         "oak",
@@ -1921,7 +1921,7 @@
         "type": "12x75",
         "slug": "herradura-reposado"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "el-tesoro-reposado",
@@ -1936,7 +1936,7 @@
       "avg_price_usd": 69.99,
       "price_low_usd": 42.99,
       "price_high_usd": 84.99,
-      "price_source": "12x75 US online shops: median of 28 shops (low $42.99, high $84.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 27 shops (low $42.99, high $84.99), 2026-12-24",
       "tasting_notes": [
         "agave",
         "oak",
@@ -1951,7 +1951,7 @@
         "type": "12x75",
         "slug": "el-tesoro-reposado"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "olmeca-altos-plata",
@@ -1966,7 +1966,7 @@
       "avg_price_usd": 29.0,
       "price_low_usd": 17.99,
       "price_high_usd": 39.15,
-      "price_source": "12x75 US online shops: median of 18 shops (low $17.99, high $39.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 18 shops (low $17.99, high $39.99), 2026-12-24",
       "tasting_notes": [
         "agave",
         "citrus",
@@ -1982,7 +1982,7 @@
         "type": "12x75",
         "slug": "olmeca-altos-plata"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "lalo-blanco",
@@ -1997,7 +1997,7 @@
       "avg_price_usd": 47.99,
       "price_low_usd": 37.99,
       "price_high_usd": 54.99,
-      "price_source": "12x75 US online shops: median of 29 shops (low $37.99, high $54.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 29 shops (low $37.99, high $54.99), 2026-12-24",
       "tasting_notes": [
         "agave",
         "citrus",
@@ -2012,7 +2012,7 @@
         "type": "12x75",
         "slug": "lalo-blanco"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "del-maguey-vida",
@@ -2027,7 +2027,7 @@
       "avg_price_usd": 39.99,
       "price_low_usd": 32.99,
       "price_high_usd": 49.99,
-      "price_source": "12x75 US online shops: median of 20 shops (low $32.99, high $49.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 19 shops (low $32.99, high $49.99), 2026-12-24",
       "tasting_notes": [
         "smoke",
         "agave",
@@ -2043,7 +2043,7 @@
         "type": "12x75",
         "slug": "del-maguey-vida-mezcal"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "montelobos-espadin",
@@ -2058,7 +2058,7 @@
       "avg_price_usd": 48.49,
       "price_low_usd": 35.99,
       "price_high_usd": 54.99,
-      "price_source": "12x75 US online shops: median of 14 shops (low $35.99, high $54.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 14 shops (low $35.99, high $54.99), 2026-12-24",
       "tasting_notes": [
         "smoke",
         "herbal",
@@ -2073,7 +2073,7 @@
         "type": "12x75",
         "slug": "montelobos-espadin-mezcal"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "bacardi-superior",
@@ -2086,9 +2086,9 @@
       "community_rating": 1.8,
       "rating_source": "Rum Ratings community 3.5/10 (773 ratings)",
       "avg_price_usd": 15.99,
-      "price_low_usd": 12.99,
+      "price_low_usd": 13.99,
       "price_high_usd": 21.59,
-      "price_source": "12x75 US online shops: median of 15 shops (low $12.99, high $21.95), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 15 shops (low $13.99, high $21.95), 2026-12-24",
       "tasting_notes": [
         "light",
         "vanilla",
@@ -2103,7 +2103,7 @@
         "type": "12x75",
         "slug": "bacardi-superior"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "zacapa-23",
@@ -2118,7 +2118,7 @@
       "avg_price_usd": 57.99,
       "price_low_usd": 52.95,
       "price_high_usd": 61.99,
-      "price_source": "12x75 US online shops: median of 8 shops (low $52.95, high $61.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 8 shops (low $52.95, high $61.99), 2026-12-24",
       "tasting_notes": [
         "caramel",
         "dried fruit",
@@ -2133,7 +2133,7 @@
         "type": "12x75",
         "slug": "zacapa-23"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "appleton-signature",
@@ -2148,7 +2148,7 @@
       "avg_price_usd": 24.99,
       "price_low_usd": 19.99,
       "price_high_usd": 33.74,
-      "price_source": "12x75 US online shops: median of 14 shops (low $19.99, high $36.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 14 shops (low $19.99, high $36.99), 2026-12-24",
       "tasting_notes": [
         "orange peel",
         "molasses",
@@ -2163,7 +2163,7 @@
         "type": "12x75",
         "slug": "appleton-estate-signature"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "mount-gay-eclipse",
@@ -2178,7 +2178,7 @@
       "avg_price_usd": 24.99,
       "price_low_usd": 18.99,
       "price_high_usd": 30.99,
-      "price_source": "12x75 US online shops: median of 14 shops (low $18.99, high $30.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 14 shops (low $18.99, high $30.99), 2026-12-24",
       "tasting_notes": [
         "banana",
         "vanilla",
@@ -2193,7 +2193,7 @@
         "type": "12x75",
         "slug": "mount-gay-eclipse"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "diplomatico-reserva-exclusiva",
@@ -2208,7 +2208,7 @@
       "avg_price_usd": 42.4,
       "price_low_usd": 32.99,
       "price_high_usd": 49.99,
-      "price_source": "12x75 US online shops: median of 25 shops (low $32.99, high $49.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 25 shops (low $32.99, high $49.99), 2026-12-24",
       "tasting_notes": [
         "toffee",
         "dark chocolate",
@@ -2223,7 +2223,7 @@
         "type": "12x75",
         "slug": "diplomatico-reserva-exclusiva"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "hendricks",
@@ -2238,7 +2238,7 @@
       "avg_price_usd": 39.97,
       "price_low_usd": 27.99,
       "price_high_usd": 44.99,
-      "price_source": "12x75 US online shops: median of 14 shops (low $27.99, high $44.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 14 shops (low $27.99, high $44.99), 2026-12-24",
       "tasting_notes": [
         "cucumber",
         "rose",
@@ -2253,7 +2253,7 @@
         "type": "12x75",
         "slug": "hendricks"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "tanqueray-london-dry",
@@ -2268,7 +2268,7 @@
       "avg_price_usd": 26.99,
       "price_low_usd": 20.99,
       "price_high_usd": 34.99,
-      "price_source": "12x75 US online shops: median of 17 shops (low $20.99, high $34.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 17 shops (low $20.99, high $34.99), 2026-12-24",
       "tasting_notes": [
         "juniper",
         "coriander",
@@ -2283,7 +2283,7 @@
         "type": "12x75",
         "slug": "tanqueray-london-dry"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "tanqueray-no-ten",
@@ -2298,7 +2298,7 @@
       "avg_price_usd": 38.99,
       "price_low_usd": 29.99,
       "price_high_usd": 44.46,
-      "price_source": "12x75 US online shops: median of 14 shops (low $29.99, high $44.46), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 14 shops (low $29.99, high $44.46), 2026-12-24",
       "tasting_notes": [
         "grapefruit",
         "lime",
@@ -2314,7 +2314,7 @@
         "type": "12x75",
         "slug": "tanqueray-no-ten"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "bombay-sapphire",
@@ -2329,7 +2329,7 @@
       "avg_price_usd": 25.0,
       "price_low_usd": 22.99,
       "price_high_usd": 33.75,
-      "price_source": "12x75 US online shops: median of 15 shops (low $22.99, high $35.29), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 15 shops (low $22.99, high $35.29), 2026-12-24",
       "tasting_notes": [
         "juniper",
         "citrus",
@@ -2345,7 +2345,7 @@
         "type": "12x75",
         "slug": "bombay-sapphire"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "beefeater-london-dry",
@@ -2360,7 +2360,7 @@
       "avg_price_usd": 22.99,
       "price_low_usd": 17.99,
       "price_high_usd": 31.04,
-      "price_source": "12x75 US online shops: median of 24 shops (low $17.99, high $34.00), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 24 shops (low $17.99, high $34.00), 2026-12-24",
       "tasting_notes": [
         "juniper",
         "citrus",
@@ -2375,7 +2375,7 @@
         "type": "12x75",
         "slug": "beefeater-london-dry"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "botanist-islay",
@@ -2390,7 +2390,7 @@
       "avg_price_usd": 39.97,
       "price_low_usd": 30.99,
       "price_high_usd": 45.99,
-      "price_source": "12x75 US online shops: median of 21 shops (low $30.99, high $45.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 21 shops (low $30.99, high $45.99), 2026-12-24",
       "tasting_notes": [
         "herbal",
         "juniper",
@@ -2405,7 +2405,7 @@
         "type": "12x75",
         "slug": "the-botanist-islay-dry"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "plymouth-gin",
@@ -2420,7 +2420,7 @@
       "avg_price_usd": 36.99,
       "price_low_usd": 28.99,
       "price_high_usd": 41.99,
-      "price_source": "12x75 US online shops: median of 14 shops (low $28.99, high $41.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 13 shops (low $28.99, high $41.99), 2026-12-24",
       "tasting_notes": [
         "earthy",
         "juniper",
@@ -2435,7 +2435,7 @@
         "type": "12x75",
         "slug": "plymouth-original-gin"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "aviation-gin",
@@ -2450,7 +2450,7 @@
       "avg_price_usd": 26.99,
       "price_low_usd": 9.99,
       "price_high_usd": 36.44,
-      "price_source": "12x75 US online shops: median of 25 shops (low $9.99, high $43.50), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 25 shops (low $9.99, high $43.50), 2026-12-24",
       "tasting_notes": [
         "lavender",
         "sarsaparilla",
@@ -2465,7 +2465,7 @@
         "type": "12x75",
         "slug": "aviation-american-gin"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "roku-gin",
@@ -2480,7 +2480,7 @@
       "avg_price_usd": 32.99,
       "price_low_usd": 23.95,
       "price_high_usd": 44.54,
-      "price_source": "12x75 US online shops: median of 21 shops (low $23.95, high $44.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 21 shops (low $23.95, high $44.99), 2026-12-24",
       "tasting_notes": [
         "sakura",
         "yuzu",
@@ -2495,7 +2495,7 @@
         "type": "12x75",
         "slug": "roku-japanese-craft-gin"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "monkey-47",
@@ -2510,7 +2510,7 @@
       "avg_price_usd": 66.0,
       "price_low_usd": 64.99,
       "price_high_usd": 69.99,
-      "price_source": "12x75 US online shops: median of 4 shops (low $64.99, high $69.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 4 shops (low $64.99, high $69.99), 2026-12-24",
       "tasting_notes": [
         "lingonberry",
         "juniper",
@@ -2525,7 +2525,7 @@
         "type": "12x75",
         "slug": "monkey-47-schwarzwald-dry-gin"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "empress-1908",
@@ -2540,7 +2540,7 @@
       "avg_price_usd": 39.99,
       "price_low_usd": 25.99,
       "price_high_usd": 49.98,
-      "price_source": "12x75 US online shops: median of 29 shops (low $25.99, high $49.98), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 29 shops (low $25.99, high $49.98), 2026-12-24",
       "tasting_notes": [
         "butterfly pea",
         "citrus",
@@ -2555,7 +2555,7 @@
         "type": "12x75",
         "slug": "empress-1908-indigo-gin"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "titos",
@@ -2570,7 +2570,7 @@
       "avg_price_usd": 22.99,
       "price_low_usd": 16.95,
       "price_high_usd": 29.37,
-      "price_source": "12x75 US online shops: median of 21 shops (low $16.95, high $29.37), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 21 shops (low $16.95, high $29.37), 2026-12-24",
       "tasting_notes": [
         "clean",
         "corn sweetness",
@@ -2585,7 +2585,7 @@
         "type": "12x75",
         "slug": "titos"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "grey-goose",
@@ -2600,7 +2600,7 @@
       "avg_price_usd": 28.49,
       "price_low_usd": 19.99,
       "price_high_usd": 38.46,
-      "price_source": "12x75 US online shops: median of 22 shops (low $19.99, high $45.05), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 22 shops (low $19.99, high $45.05), 2026-12-24",
       "tasting_notes": [
         "clean",
         "almond",
@@ -2615,7 +2615,7 @@
         "type": "12x75",
         "slug": "grey-goose"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "ketel-one",
@@ -2630,7 +2630,7 @@
       "avg_price_usd": 24.99,
       "price_low_usd": 16.99,
       "price_high_usd": 33.74,
-      "price_source": "12x75 US online shops: median of 16 shops (low $16.99, high $34.18), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 16 shops (low $16.99, high $34.18), 2026-12-24",
       "tasting_notes": [
         "clean",
         "citrus",
@@ -2645,7 +2645,7 @@
         "type": "12x75",
         "slug": "ketel-one"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "belvedere",
@@ -2660,7 +2660,7 @@
       "avg_price_usd": 32.99,
       "price_low_usd": 26.99,
       "price_high_usd": 41.99,
-      "price_source": "12x75 US online shops: median of 12 shops (low $26.99, high $41.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 12 shops (low $26.99, high $41.99), 2026-12-24",
       "tasting_notes": [
         "creamy",
         "vanilla",
@@ -2675,7 +2675,7 @@
         "type": "12x75",
         "slug": "belvedere"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "chopin-potato",
@@ -2690,7 +2690,7 @@
       "avg_price_usd": 31.99,
       "price_low_usd": 23.99,
       "price_high_usd": 39.99,
-      "price_source": "12x75 US online shops: median of 17 shops (low $23.99, high $39.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 17 shops (low $23.99, high $39.99), 2026-12-24",
       "tasting_notes": [
         "creamy",
         "earthy",
@@ -2705,7 +2705,7 @@
         "type": "12x75",
         "slug": "chopin-potato"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "absolut",
@@ -2720,7 +2720,7 @@
       "avg_price_usd": 22.99,
       "price_low_usd": 15.99,
       "price_high_usd": 26.99,
-      "price_source": "12x75 US online shops: median of 9 shops (low $15.99, high $26.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 9 shops (low $15.99, high $26.99), 2026-12-24",
       "tasting_notes": [
         "clean",
         "grain",
@@ -2735,7 +2735,7 @@
         "type": "12x75",
         "slug": "absolut-original"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "campari",
@@ -2750,7 +2750,7 @@
       "avg_price_usd": 32.0,
       "price_low_usd": 24.95,
       "price_high_usd": 39.99,
-      "price_source": "12x75 US online shops: median of 19 shops (low $24.95, high $39.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 19 shops (low $24.95, high $39.99), 2026-12-24",
       "tasting_notes": [
         "bitter orange",
         "herbal",
@@ -2765,7 +2765,7 @@
         "type": "12x75",
         "slug": "campari"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "aperol",
@@ -2780,7 +2780,7 @@
       "avg_price_usd": 29.99,
       "price_low_usd": 21.95,
       "price_high_usd": 40.49,
-      "price_source": "12x75 US online shops: median of 29 shops (low $21.95, high $41.85), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 29 shops (low $21.95, high $41.85), 2026-12-24",
       "tasting_notes": [
         "orange",
         "rhubarb",
@@ -2795,7 +2795,7 @@
         "type": "12x75",
         "slug": "aperol"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "cointreau",
@@ -2810,7 +2810,7 @@
       "avg_price_usd": 39.99,
       "price_low_usd": 29.95,
       "price_high_usd": 46.46,
-      "price_source": "12x75 US online shops: median of 11 shops (low $29.95, high $46.46), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 11 shops (low $29.95, high $46.46), 2026-12-24",
       "tasting_notes": [
         "orange peel",
         "sweet orange",
@@ -2825,7 +2825,7 @@
         "type": "12x75",
         "slug": "cointreau"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "grand-marnier",
@@ -2837,10 +2837,10 @@
       "size_ml": 750,
       "community_rating": 4.9,
       "rating_source": "Total Wine customer rating 4.9/5 (1,305 reviews)",
-      "avg_price_usd": 44.5,
+      "avg_price_usd": 44.0,
       "price_low_usd": 35.99,
       "price_high_usd": 49.99,
-      "price_source": "12x75 US online shops: median of 20 shops (low $35.99, high $49.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 19 shops (low $35.99, high $49.99), 2026-12-24",
       "tasting_notes": [
         "orange",
         "cognac",
@@ -2855,7 +2855,7 @@
         "type": "12x75",
         "slug": "grand-marnier-cordon-rouge"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     },
     {
       "id": "baileys",
@@ -2870,7 +2870,7 @@
       "avg_price_usd": 30.5,
       "price_low_usd": 22.99,
       "price_high_usd": 41.18,
-      "price_source": "12x75 US online shops: median of 20 shops (low $22.99, high $43.99), 2026-12-23",
+      "price_source": "12x75 US online shops: median of 20 shops (low $22.99, high $43.99), 2026-12-24",
       "tasting_notes": [
         "cream",
         "chocolate",
@@ -2885,7 +2885,7 @@
         "type": "12x75",
         "slug": "baileys-original"
       },
-      "updated_at": "2026-12-23T18:17:32-05:00"
+      "updated_at": "2026-12-24T09:01:52-05:00"
     }
   ]
 }
