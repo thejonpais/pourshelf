@@ -243,17 +243,47 @@
     openDetail(id);
   });
 
-  var TESS_URL = "https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js";
-  function loadTesseract() {
-    if (window.Tesseract) return Promise.resolve(window.Tesseract);
+  // ---------- Label scanning (OCR + fuzzy catalog matching) ----------
+  var TESS_URLS = [
+    "https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js",
+    "https://unpkg.com/tesseract.js@5.1.1/dist/tesseract.min.js",
+    "https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"
+  ];
+  function loadScript(src, ms) {
     return new Promise(function (resolve, reject) {
-      var s = document.createElement("script"); s.src = TESS_URL; s.async = true;
-      s.onload = function () { window.Tesseract ? resolve(window.Tesseract) : reject(new Error("OCR unavailable")); };
-      s.onerror = function () { reject(new Error("Could not load the text reader (offline?)")); };
+      var s = document.createElement("script"); s.src = src; s.async = true;
+      var done = false;
+      var timer = setTimeout(function () { if (!done) { done = true; reject(new Error("timeout")); } }, ms);
+      s.onload = function () { if (!done) { done = true; clearTimeout(timer); resolve(); } };
+      s.onerror = function () { if (!done) { done = true; clearTimeout(timer); s.remove(); reject(new Error("load failed")); } };
       document.head.appendChild(s);
-      setTimeout(function () { if (!window.Tesseract) reject(new Error("Text reader took too long to load")); }, 20000);
     });
   }
+  var tessLoad = null;
+  function loadTesseract() {
+    if (window.Tesseract) return Promise.resolve(window.Tesseract);
+    if (tessLoad) return tessLoad;
+    tessLoad = (async function () {
+      for (var i = 0; i < TESS_URLS.length; i++) {
+        try { await loadScript(TESS_URLS[i], 20000); if (window.Tesseract) return window.Tesseract; } catch (e) {}
+      }
+      throw new Error("Could not load the label reader. Check your internet connection and try again");
+    })();
+    tessLoad.catch(function () { tessLoad = null; });
+    return tessLoad;
+  }
+  var workerPromise = null;
+  function getWorker() {
+    if (workerPromise) return workerPromise;
+    workerPromise = loadTesseract().then(function (T) { return T.createWorker("eng"); });
+    workerPromise.catch(function () { workerPromise = null; });
+    return workerPromise;
+  }
+  function withTimeout(p, ms, msg) {
+    var t;
+    return Promise.race([p, new Promise(function (_, rej) { t = setTimeout(function () { rej(new Error(msg)); }, ms); })]).then(function (v) { clearTimeout(t); return v; }, function (e) { clearTimeout(t); throw e; });
+  }
+
   function lev(a, b) {
     var m = a.length, n = b.length; if (!m) return n; if (!n) return m;
     var prev = [], cur = [], i, j;
@@ -261,77 +291,262 @@
     for (i = 1; i <= m; i++) { cur[0] = i; for (j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); var t = prev; prev = cur; cur = t; }
     return prev[n];
   }
-  function sim(a, b) { var L = Math.max(a.length, b.length); return L ? 1 - lev(a, b) / L : 0; }
-  var STOP = { the: 1, of: 1, and: 1, year: 1, years: 1, old: 1, whiskey: 1, whisky: 1, straight: 1, kentucky: 1, "750": 1, ml: 1, alc: 1, vol: 1, proof: 1 };
-  function matchText(text) {
-    var t = norm(text), words = t.split(" ").filter(Boolean), padded = " " + t + " ";
+  // Similarity of the best-matching substring of hay to needle (edit distance with free ends).
+  function subsim(hay, needle) {
+    var m = needle.length, n = hay.length, i, j;
+    if (!m || !n) return 0;
+    var prev = new Array(n + 1).fill(0), cur = new Array(n + 1);
+    for (i = 1; i <= m; i++) {
+      cur[0] = i;
+      for (j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (needle[i - 1] === hay[j - 1] ? 0 : 1));
+      var t = prev; prev = cur; cur = t;
+    }
+    var best = m;
+    for (j = 0; j <= n; j++) best = Math.min(best, prev[j]);
+    return 1 - best / m;
+  }
+  // Words that appear on almost every liquor label and should not identify a bottle by themselves.
+  var GENERIC = {};
+  "the of and year years old yr yrs whiskey whisky straight kentucky bourbon rye tennessee irish scotch single malt barrel small batch bottled bond bib proof alc vol ml liter litre distilled distillery product usa america american handmade original reserve label anejo reposado blanco plata silver gold tequila mezcal rum gin vodka liqueur cream london dry est established aged age desde imported".split(" ").forEach(function (w) { GENERIC[w] = 1; });
+  function distinctive(toks) { return toks.filter(function (w) { return !GENERIC[w] && (w.length > 2 || /^\d+$/.test(w)); }); }
+
+  // Scores every catalog bottle (plus user-added bottles) against OCR text.
+  // Handles multi-word brands, words glued together by OCR, common OCR typos, and variant names.
+  function matchText(text, limit) {
+    var t = norm(text), words = t.split(" ").filter(Boolean), compact = t.replace(/ /g, "");
+    var padded = " " + t + " ";
+    if (!compact) return [];
     var res = allBottles().map(function (b) {
-      var names = [[b.name, 1]].concat((b.aliases || []).map(function (a) { return [a, 0.9]; })).concat(b.brand && b.brand !== b.name ? [[b.brand, 0.7]] : []);
+      var names = [[b.name, 1]].concat((b.aliases || []).map(function (a) { return [a, 0.92]; })).concat(b.brand && norm(b.brand) !== norm(b.name) ? [[b.brand, 0.72]] : []);
       var best = 0;
       names.forEach(function (pair) {
         var n = norm(pair[0]); if (!n) return;
-        if (padded.indexOf(" " + n + " ") >= 0) { best = Math.max(best, pair[1]); return; }
-        var toks = n.split(" ").filter(function (w) { return !STOP[w] && w.length > 1; });
-        if (!toks.length) return;
-        var hit = 0;
-        toks.forEach(function (w) { var s = 0; words.forEach(function (x) { s = Math.max(s, x === w ? 1 : (w.length >= 4 ? sim(x, w) : 0)); }); if (s >= 0.75) hit += s; });
-        best = Math.max(best, hit / toks.length * pair[1] * 0.9);
+        var toks = n.split(" ").filter(Boolean);
+        var dist = distinctive(toks);
+        var nc = n.replace(/ /g, "");
+        var dc = dist.join("");
+        var s = 0;
+        if (padded.indexOf(" " + n + " ") >= 0) s = 1;
+        else if (dc.length >= 4 && compact.indexOf(dc) >= 0) s = dist.length === toks.length ? 0.97 : 0.93;
+        else if (nc.length >= 5 && compact.indexOf(nc) >= 0) s = 0.95;
+        else {
+          var use = dist.length ? dist : toks;
+          var hit = 0;
+          use.forEach(function (w) {
+            var bs = 0;
+            words.forEach(function (x) {
+              if (x === w) bs = 1;
+              else if (w.length >= 4) bs = Math.max(bs, 1 - lev(x, w) / Math.max(x.length, w.length));
+            });
+            if (bs < 0.8 && w.length >= 5) { var ss = subsim(compact, w); if (ss >= 0.8) bs = Math.max(bs, ss * 0.95); }
+            if (bs >= 0.7) hit += bs;
+          });
+          var cov = hit / use.length;
+          if (dc.length >= 6) cov = Math.max(cov, subsim(compact, dc) * 0.96);
+          if (!dist.length) cov = Math.max(cov * 0.6, subsim(compact, nc) * 0.8);
+          s = cov;
+        }
+        // Variant disambiguation: reward the other distinctive words of the full name
+        // (e.g. "double oaked", "reposado", "1942", "sherry") when they appear in the text.
+        var full = distinctive(norm(b.name).split(" ").filter(Boolean));
+        var extra = 0, extraN = 0;
+        full.forEach(function (w) {
+          if (pair[1] >= 0.9 && norm(pair[0]) === norm(b.name)) return;
+          if (dist.indexOf(w) >= 0) return;
+          extraN++;
+          var bs = 0;
+          if (/^\d+$/.test(w)) bs = words.indexOf(w) >= 0 ? 1 : 0;
+          else words.forEach(function (x) { bs = Math.max(bs, x === w ? 1 : (w.length >= 4 ? 1 - lev(x, w) / Math.max(x.length, w.length) : 0)); });
+          if (bs >= 0.75) extra += bs;
+        });
+        var score = s * pair[1];
+        if (extraN && s >= 0.6) score += 0.12 * (extra / extraN);
+        // Prefer the more specific bottle when scores tie: count distinctive full-name tokens found.
+        var found = 0;
+        full.forEach(function (w) { if (words.indexOf(w) >= 0 || (w.length >= 5 && compact.indexOf(w) >= 0)) found++; });
+        best = Math.max(best, score + Math.min(found, 4) * 0.004);
       });
-      return { bottle: b, score: best };
-    }).filter(function (r) { return r.score >= 0.45; }).sort(function (a, b) { return b.score - a.score; });
-    return res.slice(0, 5);
+      return { bottle: b, score: Math.min(1, best) };
+    }).filter(function (r) { return r.score >= 0.5; }).sort(function (a, b) { return b.score - a.score; });
+    return res.slice(0, limit || 5);
   }
   window.PourShelf = { dealVerdict: dealVerdict, state: function () { return state; }, catalog: function () { return catalog; }, matchText: matchText };
 
-  function prepImage(file) {
-    return new Promise(function (resolve) {
-      var url = URL.createObjectURL(file), img = new Image();
-      img.onload = function () {
-        var max = 1400, sc = Math.min(1, max / Math.max(img.width, img.height));
-        var c = document.createElement("canvas"); c.width = Math.round(img.width * sc); c.height = Math.round(img.height * sc);
-        var ctx = c.getContext("2d"); ctx.drawImage(img, 0, 0, c.width, c.height);
-        try { var d = ctx.getImageData(0, 0, c.width, c.height), p = d.data; for (var i = 0; i < p.length; i += 4) { var g = 0.299 * p[i] + 0.587 * p[i + 1] + 0.114 * p[i + 2]; g = (g - 128) * 1.25 + 128; p[i] = p[i + 1] = p[i + 2] = g; } ctx.putImageData(d, 0, 0); } catch (e) {}
-        resolve({ url: url, canvas: c });
-      };
-      img.onerror = function () { resolve({ url: url, canvas: null }); };
-      img.src = url;
-    });
+  // Decode a photo safely: honor EXIF orientation, fall back from createImageBitmap to <img>,
+  // and downscale large phone photos (12-48 MP) so canvas work stays within iOS memory limits.
+  function decodePhoto(file) {
+    function viaImg() {
+      return new Promise(function (resolve, reject) {
+        var url = URL.createObjectURL(file), img = new Image();
+        img.onload = function () { resolve({ src: img, width: img.naturalWidth || img.width, height: img.naturalHeight || img.height, url: url }); };
+        img.onerror = function () { URL.revokeObjectURL(url); reject(new Error("decode")); };
+        img.src = url;
+      });
+    }
+    if (window.createImageBitmap) {
+      return createImageBitmap(file, { imageOrientation: "from-image" }).then(function (bmp) {
+        return { src: bmp, width: bmp.width, height: bmp.height, url: null };
+      }).catch(function () { return viaImg(); });
+    }
+    return viaImg();
   }
+  function makeCanvas(src, sw, sh, maxDim, rotate) {
+    var sc = Math.min(1, maxDim / Math.max(sw, sh));
+    if (Math.max(sw, sh) < 900) sc = Math.min(2, 900 / Math.max(sw, sh));
+    var w = Math.max(1, Math.round(sw * sc)), h = Math.max(1, Math.round(sh * sc));
+    var c = document.createElement("canvas");
+    var turn = rotate === 90 || rotate === 270;
+    c.width = turn ? h : w; c.height = turn ? w : h;
+    var ctx = c.getContext("2d", { willReadFrequently: true });
+    ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, c.width, c.height);
+    if (rotate) {
+      ctx.translate(c.width / 2, c.height / 2);
+      ctx.rotate(rotate * Math.PI / 180);
+      ctx.drawImage(src, -w / 2, -h / 2, w, h);
+    } else ctx.drawImage(src, 0, 0, w, h);
+    return c;
+  }
+  function grayOf(c) {
+    var ctx = c.getContext("2d"), d = ctx.getImageData(0, 0, c.width, c.height), p = d.data;
+    var g = new Uint8Array(p.length / 4);
+    for (var i = 0, j = 0; i < p.length; i += 4, j++) g[j] = Math.round(0.299 * p[i] + 0.587 * p[i + 1] + 0.114 * p[i + 2]);
+    return g;
+  }
+  function grayCanvas(c, mode) {
+    var g = grayOf(c), W = c.width, H = c.height;
+    var out = document.createElement("canvas"); out.width = W; out.height = H;
+    var ctx = out.getContext("2d"), d = ctx.createImageData(W, H);
+    var lo = 0, hi = 255;
+    if (mode !== "gray") {
+      var hist = new Uint32Array(256), k;
+      for (k = 0; k < g.length; k++) hist[g[k]]++;
+      var cut = g.length * 0.005, acc = 0;
+      for (k = 0; k < 256; k++) { acc += hist[k]; if (acc >= cut) { lo = k; break; } }
+      acc = 0;
+      for (k = 255; k >= 0; k--) { acc += hist[k]; if (acc >= cut) { hi = k; break; } }
+      if (hi - lo < 16) { lo = 0; hi = 255; }
+    }
+    var range = Math.max(1, hi - lo);
+    for (var j = 0; j < g.length; j++) {
+      var v = mode === "gray" ? g[j] : Math.max(0, Math.min(255, (g[j] - lo) * 255 / range));
+      if (mode === "invert") v = 255 - v;
+      d.data[j * 4] = d.data[j * 4 + 1] = d.data[j * 4 + 2] = v; d.data[j * 4 + 3] = 255;
+    }
+    ctx.putImageData(d, 0, 0);
+    return out;
+  }
+  function release(c) { if (c) { c.width = 1; c.height = 1; } }
+
+  var scanSeq = 0;
+  function renderScanResults(text, note) {
+    var st = $("scanStatus"), mt = $("scanMatches");
+    var matches = matchText(text, 3);
+    var seen = {}, clean = String(text || "").split(/\n+/).map(function (l) { return l.replace(/\s+/g, " ").trim(); }).filter(function (l) { var k = l.toLowerCase(); if (!l || seen[k]) return false; seen[k] = 1; return true; }).join(" ");
+    var strong = matches.length && matches[0].score >= 0.8;
+    if (matches.length) st.textContent = strong ? "Best matches from the label:" : "Possible matches. Tap the right bottle:";
+    else st.textContent = clean ? "Couldn't match this label to the catalog. Edit the text below or add it by name." : "No readable text found. Try a closer, well-lit photo of the front label, or type the name below.";
+    var html = matches.map(function (m) {
+      return '<button type="button" class="match" data-open="' + esc(m.bottle.id) + '"><span><b>' + esc(m.bottle.name) + '</b><br><span class="cmeta">' + esc(m.bottle.category) + (m.bottle.avg_price_usd != null ? " · avg " + money(m.bottle.avg_price_usd) : "") + (m.bottle.community_rating != null ? " · ★ " + Number(m.bottle.community_rating).toFixed(1) : "") + '</span></span><span class="pct">' + Math.round(Math.min(1, m.score) * 100) + "% match</span></button>";
+    }).join("");
+    html += '<div class="ocrfix"><label for="scanText">Text read from the label <span class="opt">(edit and match again)</span></label>' +
+      '<textarea id="scanText" rows="2" maxlength="400" placeholder="e.g. Buffalo Trace">' + esc(clean.slice(0, 400)) + '</textarea>' +
+      '<div class="row"><button class="btn small" type="button" id="scanRematch">🔎 Match this text</button>' +
+      '<button class="btn small" type="button" id="scanAddNew">＋ ' + (matches.length ? "Not these? Add as new" : "Add this bottle by name") + "</button></div></div>";
+    if (note) html += '<div class="ocr">' + esc(note) + "</div>";
+    mt.innerHTML = html;
+    $("scanRematch").onclick = function () { renderScanResults($("scanText").value, ""); };
+    $("scanText").addEventListener("keydown", function (e) { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); renderScanResults(this.value, ""); } });
+    $("scanAddNew").onclick = function () {
+      var guess = $("scanText") ? $("scanText").value.replace(/\s+/g, " ").trim().split(" ").slice(0, 6).join(" ") : "";
+      openAdd({ name: guess });
+    };
+    return matches;
+  }
+  function scanError(msg) {
+    $("scanStatus").textContent = msg;
+    $("scanMatches").innerHTML = '<div class="ocrfix"><label for="scanText">Type the bottle name</label><textarea id="scanText" rows="2" maxlength="400" placeholder="e.g. Eagle Rare 10"></textarea>' +
+      '<div class="row"><button class="btn small" type="button" id="scanRematch">🔎 Match this text</button><button class="btn small" type="button" id="scanToSearch">Search the list</button></div></div>';
+    $("scanRematch").onclick = function () { renderScanResults($("scanText").value, ""); };
+    $("scanToSearch").onclick = function () { closeSheets(); $("search").focus(); };
+  }
+
   async function handlePhoto(file) {
     if (!file) return;
+    var seq = ++scanSeq;
     var pv = $("scanPreview"), st = $("scanStatus"), mt = $("scanMatches");
     mt.innerHTML = ""; st.textContent = "Preparing photo…";
-    var pre = await prepImage(file);
-    pv.src = pre.url; pv.hidden = false;
-    st.textContent = "Loading label reader…";
-    var text = "";
-    try {
-      var T = await loadTesseract();
-      st.textContent = "Reading the label…";
-      var timeout = new Promise(function (_, rej) { setTimeout(function () { rej(new Error("Reading the label timed out")); }, 60000); });
-      var r = await Promise.race([T.recognize(pre.canvas || file, "eng"), timeout]);
-      text = (r && r.data && r.data.text) || "";
-    } catch (e) {
-      st.innerHTML = esc(e.message || "Could not read the photo") + ". You can type the bottle name in search, add it manually, or send the photo to Grok Bot.";
-      mt.innerHTML = '<button class="btn" type="button" id="scanToSearch">🔎 Type the name in search</button>';
-      $("scanToSearch").onclick = function () { closeSheets(); $("search").focus(); };
+    if (pv._url) { URL.revokeObjectURL(pv._url); pv._url = null; }
+    var purl = URL.createObjectURL(file);
+    pv._url = purl; pv.src = purl; pv.hidden = false;
+    pv.onerror = function () { pv.hidden = true; };
+
+    var photo;
+    try { photo = await decodePhoto(file); }
+    catch (e) {
+      if (seq !== scanSeq) return;
+      scanError("This photo couldn't be opened" + (/\.hei[cf]$/i.test(file.name || "") || /hei[cf]/i.test(file.type || "") ? " (HEIC format)" : "") + ". Try taking a new photo with the camera button, or type the bottle name.");
       return;
     }
-    var matches = matchText(text);
-    var clean = text.replace(/\s+/g, " ").trim();
-    if (matches.length) {
-      st.textContent = "Best matches from the label:";
-      mt.innerHTML = matches.map(function (m) { return '<button type="button" class="match" data-open="' + esc(m.bottle.id) + '"><span><b>' + esc(m.bottle.name) + '</b><br><span class="cmeta">' + esc(m.bottle.category) + (m.bottle.avg_price_usd != null ? " · avg " + money(m.bottle.avg_price_usd) : "") + (m.bottle.community_rating != null ? " · ★ " + Number(m.bottle.community_rating).toFixed(1) : "") + '</span></span><span class="pct">' + Math.round(Math.min(1, m.score) * 100) + "% match</span></button>"; }).join("") +
-        '<button class="btn" type="button" id="scanAddNew">＋ Not these? Add as a new bottle</button>';
-    } else {
-      st.textContent = clean ? "Couldn't match this label to the catalog." : "No readable text found on the label.";
-      mt.innerHTML = '<button class="btn primary" type="button" id="scanAddNew">＋ Add this bottle by name</button>';
+    if (seq !== scanSeq) return;
+    if (photo.url) { // show the decoded image (works for formats the <img> preview can't show)
+      pv.src = photo.url; pv.hidden = false;
     }
-    if (clean) mt.innerHTML += '<div class="ocr">Label text read: ' + esc(clean.slice(0, 300)) + "</div>";
-    var an = $("scanAddNew");
-    if (an) an.onclick = function () { var guess = clean.split(/\s+/).slice(0, 5).join(" "); openAdd({ name: guess }); };
+    var base;
+    try { base = makeCanvas(photo.src, photo.width, photo.height, 1600, 0); }
+    catch (e) { scanError("This photo is too large to process on this device. Try a smaller photo or type the bottle name."); return; }
+    if (photo.src.close) photo.src.close();
+
+    st.textContent = "Loading label reader…";
+    var worker;
+    try { worker = await withTimeout(getWorker(), 45000, "The label reader took too long to load. Check your connection and try again"); }
+    catch (e) {
+      if (seq !== scanSeq) return;
+      workerPromise = null;
+      scanError((e && e.message) || "Could not start the label reader");
+      return;
+    }
+    if (seq !== scanSeq) return;
+
+    var texts = [], bestScore = 0, deadline = Date.now() + 75000;
+    async function ocr(canvas, label) {
+      if (Date.now() > deadline) return;
+      st.textContent = "Reading the label" + (label ? " (" + label + ")" : "") + "…";
+      try {
+        var r = await withTimeout(worker.recognize(canvas), Math.max(5000, deadline - Date.now()), "Reading the label timed out");
+        var txt = (r && r.data && r.data.text) || "";
+        if (txt.trim()) texts.push(txt);
+        var m = matchText(texts.join("\n"), 1);
+        bestScore = m.length ? m[0].score : 0;
+      } catch (e) {
+        if (/timed out/.test(e && e.message)) throw e;
+      }
+    }
+    try {
+      // Pass 1: the plain color photo. Grayscale conversion can erase light text on red/dark labels.
+      await ocr(base, "");
+      // Pass 2: grayscale (helps small or faint text).
+      if (bestScore < 0.9) { var g = grayCanvas(base, "gray"); await ocr(g, "enhancing"); release(g); }
+      // Pass 3: contrast-stretched grayscale.
+      if (bestScore < 0.8) { var s = grayCanvas(base, "stretch"); await ocr(s, "contrast"); release(s); }
+      // Pass 4: inverted, for light text on dark labels.
+      if (bestScore < 0.8) { var iv = grayCanvas(base, "invert"); await ocr(iv, "inverted"); release(iv); }
+      // Passes 5-7: rotated, for sideways or upside-down photos.
+      var rots = [90, 270, 180];
+      for (var i = 0; i < rots.length && bestScore < 0.7; i++) {
+        var rc = makeCanvas(base, base.width, base.height, 1600, rots[i]);
+        await ocr(rc, "rotated");
+        if (bestScore < 0.7) { var ri = grayCanvas(rc, "invert"); await ocr(ri, "rotated"); release(ri); }
+        release(rc);
+      }
+    } catch (e) {
+      if (seq !== scanSeq) return;
+      if (!texts.length) { release(base); scanError((e && e.message) || "Could not read the photo"); return; }
+    }
+    release(base);
+    if (seq !== scanSeq) return;
+    renderScanResults(texts.join("\n"), "");
   }
-  function openScan() { $("scanPreview").hidden = true; $("scanStatus").textContent = ""; $("scanMatches").innerHTML = ""; openSheet("scanSheet"); }
+  function openScan() { scanSeq++; $("scanPreview").hidden = true; $("scanStatus").textContent = ""; $("scanMatches").innerHTML = ""; openSheet("scanSheet"); }
 
   function exportData() {
     var blob = new Blob([JSON.stringify({ app: "PourShelf", version: 1, exported_at: new Date().toISOString(), ratings: state.ratings, custom: state.custom }, null, 2)], { type: "application/json" });
